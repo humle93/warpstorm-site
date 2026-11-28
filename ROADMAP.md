@@ -8,10 +8,13 @@
 - ✅ Terms & Conditions live på `/terms-conditions/`; Privacy-dublet (draft) fjernet
 - ✅ Lore-kategorien har nu alle 4 lore-indlæg
 - ✅ Ny side "Latest Guides" (`/latest/`), "Start Here" genopbygget (id 212)
-- 🆕 3 nye drafts klar til review: *How to Magnetize Warhammer Models* (215), *How to Base Miniatures* (216), *How to Strip Paint from Miniatures* (217). Har disclosure, FAQ og interne links. Mangler featured image.
+- (tidligere drafts, nu udgivet:) *How to Magnetize Warhammer Models* (215), *How to Base Miniatures* (216), *How to Strip Paint from Miniatures* (217). Har disclosure, FAQ og interne links. Mangler featured image.
 - 🆕 Ny kategoristruktur vokser frem ved siden af den gamle: Getting Started, Painting, Hobby Tools, Deals, Reviews, Storage & Transport. Den overlapper Armies/Guides/Hobby, så der skal vælges én struktur.
-- ⏳ Privacy Policy ligger stadig på `/privacy-policy-2/`. Det skal rettes i wp-admin (Quick Edit → Slug `privacy-policy`), fordi de tilgængelige værktøjer ikke kan ændre en slug.
-- ⏳ De 12 Workbench/Lore-artikler mangler stadig featured images, og der findes ingen billeder til dem endnu.
+- ✅ Privacy Policy flyttet til `/privacy-policy/`, og footer-linket er rettet. Den gamle `/privacy-policy-2/` giver 404, fordi der mangler et redirect (se Fase 1).
+- ✅ De 3 drafts er udgivet med korte slugs og excerpts: `/how-to-magnetize-warhammer-models/`, `/how-to-base-miniatures/`, `/how-to-strip-paint-from-miniatures/`
+- ✅ Rank Math-meta (title, description, focus keyword) er udfyldt på alle tjekkede indlæg
+- ⏳ 15 artikler mangler featured image (12 Workbench/Lore + 3 nye). Aimlapi kræver nyt login, og Canva leverer kun miniaturer via MCP, så billedgenerering er blokeret.
+- ⏳ Kategorierne er midt i en migration (gammel + ny tildelt samtidig). Den er ikke rørt, for ikke at kollidere med det igangværende arbejde.
 
 ## Status 11/11 (første live-tjek)
 
@@ -43,7 +46,8 @@
 - [ ] Backup-plan (UpdraftPlus eller Hostinger-backup verificeret)
 
 ## Fase 1 — Lanceringsklar (juridisk + teknisk)
-- [~] Privacy Policy: dubletten er slettet; slug skal ændres fra `privacy-policy-2` til `privacy-policy` i wp-admin
+- [x] Privacy Policy på `/privacy-policy/`, og footer-linket er rettet
+- [ ] 301-redirect `/privacy-policy-2/` → `/privacy-policy/` (Rank Math → Redirections eller Redirection-plugin)
 - [x] Terms & Conditions live (`/terms-conditions/`); tjek at EU-fortrydelsesret står i den, før shoppen åbner
 - [ ] Cookie-banner (GDPR) — nødvendigt, fordi GA/Site Kit kører
 - [ ] Footer-links: Privacy · Terms · Affiliate Disclosure · Contact
@@ -62,7 +66,7 @@
 
 ## Fase 3 — Indhold: artikel 18–34
 Forslag fra `articles/00-status.md`, som skal bekræftes med Henning. Udgivelsestempo: 2–3 om ugen.
-- **Klar i drafts:** Magnetize Models · Basing Guide · Strip Paint (review, featured image, publish)
+- [x] Udgivet 28/11: Magnetize Models · Basing Guide · Strip Paint (mangler featured image + indgående interne links fra Best Hobby Tools/Kitbashing)
 - **Warhammer (5):** How to Paint Your First Miniature · Your First 500-Point Game · 40K Glossary for Beginners · Best Starter Paints · Combat Patrol Explained
 - **Workbench (5):** Wet Palette DIY · Batch Painting · Basing Guide · Contrast Paints · Miniature Photography
 - **Lore (7):** The Beacons · Storm-metal · Ghost Ship Stories II · Zealots deep-dive · Nomads deep-dive · Cults deep-dive · Timeline of the Storm
