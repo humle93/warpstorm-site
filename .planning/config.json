@@ -1,0 +1,5 @@
+{
+  "tdd_mode": false,
+  "verification": "Warp-MCP live reads (wp_count_posts, wp_verify_rendered_page) and deploy/RUNBOOK.md checks",
+  "language": "da (docs), en (site content)"
+}
