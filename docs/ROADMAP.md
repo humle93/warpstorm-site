@@ -1,6 +1,6 @@
 # Warpstorm — Roadmap
 
-Status pr. **16. november 2026**. Sitet er live på https://warpstorm.online: 17 posts, 9 sider, 12 billeder,
+Status pr. **16. november 2026** (AI-regel ændret 9. december 2026, se nedenfor). Sitet er live på https://warpstorm.online: 17 posts, 9 sider, 12 billeder,
 engelsk, Extendable-tema. Al status her er målt live (Warp-MCP) eller i repoet — ikke gættet.
 Detaljer pr. post og fejl: [`articles/00-status.md`](../articles/00-status.md). Sådan går ændringer live:
 [`deploy/RUNBOOK.md`](../deploy/RUNBOOK.md).
@@ -38,7 +38,7 @@ mærker) og vores egen lore er ikke GW-IP. Derfor: 40K-guides bringer trafik, ud
 | 4 | **Kontakt**: offentlig e-mail eller formular | Henning | Siden har ingen kontaktmulighed | Privatlivspolitikken henviser til kontaktsiden |
 | 5 | **Småting i wp-admin**: privacy-slug → `privacy-policy`, menu i Site Editor, Novamira fra hvis ubrugt | Henning | Uændret | 10-15 min. i alt |
 | 6 | **Gear-tabeller i begynder-posts** (starter-udstyr: værktøj, maling, pensler — ingen GW-produktnavne) | Claude | Live er nyere end repoet; skal trækkes ned først | Begynder-posts er de mest søgte |
-| 7 | **"How to Paint Your First Miniature"** (første nye artikel) | Henning skriver, Claude redigerer/SEO | Mangler; to artikler linker til emnet | GW's politik: fan-indhold skal være menneskeskabt |
+| 7 | **"How to Paint Your First Miniature"** (første nye artikel) | Claude skriver kladde, Henning gennemgår | Mangler; to artikler linker til emnet | AI-indhold er tilladt (9/12), men gemmes som kladde og udgives først efter Hennings gennemlæsning |
 | 8 | **Udvalgte billeder** til de 12 Workbench- og Lore-posts (egne fotos af eget arbejde er bedst) | Henning | Ingen billeder | Klikrate i Google og deling |
 
 ## Senere
@@ -50,10 +50,18 @@ mærker) og vores egen lore er ikke GW-IP. Derfor: 40K-guides bringer trafik, ud
 - **Oprydning i repoet**: behold `articles-v2/` → `html-v2/` → `payloads-final/` + `deploy/`; slet `payloads/`, `payloads-ready/`, `deploy/payloads/`, `deploy/lib/payloads-json/` og spejlet `warpstorm/`.
 - **Annoncer**: kun hvis affiliate ikke bærer, og efter en vurdering af GW's IP-politik. AdSense-pluginnet i `adsense/` er ikke i brug.
 
+## AI-indhold: tilladt, men kun som kladde
+
+**Beslutning 9. december 2026 (Henning):** AI-skrevne artikler og billeder til Warpstorm er tilladt. De **gemmes som kladder** og udgives ikke af sig selv.
+
+- Alt AI-indhold oprettes med status `draft` (Warp-MCP/Novamira). Intet udgives, før Henning har læst det igennem og sagt ja.
+- Hver kladde mærkes som AI-udkast, så den ikke forveksles med færdigt indhold.
+- Games Workshops IP-politik er ikke ændret: ingen salg af regler, hærlister eller STL-filer af GW-modeller, og ingen GW-produktnavne i gear-tabeller. Ændringen gælder kun, hvem der skriver teksten, og at den gennemgås, før den går live.
+- Har du læst politikken på ny og vurderer, at AI-indhold stadig er en risiko for sitet, så er det dig, der bestemmer; sig til, så skrives reglen om.
+
 ## Bevidst fravalgt
 
 - Salg af regler, hærlister eller STL-filer af GW-modeller (IP).
-- AI-genererede artikler og billeder til nyt fan-indhold (GW's politik kræver menneskeskabt indhold).
 - STL-Patreon med egne modeller: stort potentiale, men et job, ikke passiv indtægt.
 
 ## Sådan holder vi den ærlig

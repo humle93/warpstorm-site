@@ -55,7 +55,7 @@ Sider tilføjet 16/11: Terms & Conditions (id 161). Forsiden hedder nu "Home".
 3. Henning: kontakt-e-mail eller formular, cookie-samtykke, privacy-slug, Novamira til/fra, menu.
 4. Udvalgte billeder til de 12 Workbench- og Lore-posts (der findes ingen billeder til dem endnu).
 5. Begynder-posts: gear-tabeller (starter-udstyr: maling, pensler, værktøj — ingen GW-produktnavne i tabellerne).
-6. De resterende 17 artikler (nedenfor). Bemærk: GW's IP-politik siger, at fan-indhold skal være menneskeskabt (ikke generativ AI).
+6. De resterende 17 artikler (nedenfor). AI-indhold er tilladt siden 9/12, men gemmes som kladde og udgives først efter Hennings gennemlæsning (se `docs/ROADMAP.md`). GW's IP-politik gælder ellers uændret.
 
 ## Resterende artikler (forslag fra 25/10, ikke bekræftet)
 - Warhammer: How to Paint Your First Miniature · Your First 500-Point Game · 40K Glossary for Beginners · Best Starter Paints · Combat Patrol explained
