@@ -13,3 +13,13 @@ Alle links peger på kladder (post-ID i parentes) og virker først, når Henning
 | 5 | Beacons of the Warpstorm (235) | Beacons of the Warpstorm: Original Sci-Fi Lore | How lighthouse towers guide ships through a storm that swallows fleets. #scifi #worldbuilding | Original Sci-Fi Lore | Rusten fyrtårn mod violet-turkis storm |
 
 Regler: ingen GW-produktnavne i pin-tekst, ingen påstande om tilknytning til Games Workshop, post kun efter udgivelse.
+
+## Batch 2 (kladder 241–245)
+
+| # | Artikel (ID) | Pin-titel | Beskrivelse | Board | Billedidé |
+|---|---|---|---|---|---|
+| 6 | Batch Painting Miniatures (241) | Batch Paint a Whole Squad Faster | Paint by colour, not by model. A simple workflow that saves hours. #miniaturepainting #batchpainting | Miniature Painting for Beginners | Række af ens modeller på kork, tekst "Paint by colour" |
+| 7 | Miniature Basing Guide (242) | 5 Easy Base Styles for Tabletop Miniatures | Sand, grass, ruined tiles, rust and ash. Ten minutes per model. #miniaturebasing #tabletop | Miniature Painting for Beginners | Fem baser side om side, nummereret |
+| 8 | Miniature Photography (243) | Photograph Your Miniatures With a Phone | Backdrop, two lamps and a few settings are all you need. #miniaturephotography #hobby | Hobby Tools | Simpel opstilling: telefon, to lamper, grå baggrund |
+| 9 | Warhammer 40K Glossary (244) | Warhammer 40K Glossary for Beginners | Plain-English definitions of the terms you hear at the table. #warhammer40k #beginner | Warhammer 40K Starter Guide | Ordbogs-layout med fem nøgleord |
+| 10 | Combat Patrol Boxes Explained (245) | Are Combat Patrol Boxes Good Value? | What is inside, who it suits and how to check the price. #warhammer40k #firstarmy | Warhammer 40K Starter Guide | Boks med modeller, tekst "Value check" |
