@@ -2,20 +2,20 @@
 
 ## Overblik
 
-Denne roadmap tager `https://warpstorm.online` fra verificeret live-baseline og drift-kortlægning gennem affiliate-aktivering (Release 1), GDPR- og kontaktcompliance, synkronisering og monetisering af begynder-guiderne samt menneskeskabt indholds- og billedudbygning — alt styret efter deploy-plan v2 (`deploy/RUNBOOK.md`) og Games Workshops IP-regler.
+Denne roadmap tager `https://warpstorm.online` fra verificeret live-baseline og Bølge 5-forberedelse gennem Bølge 6 non-GW guides og Bølge 5 pre-flight (Phase 2), ejer-godkendt kirurgisk Bølge 5-deploy af AdSense-only/WebP/HTML/meta (Phase 3), GDPR cookie-samtykke og kontaktside (Phase 4), live-synkronisering/IP-sikring af nyere indhold (Phase 5) samt menneskeskabt 40K-indhold og originale digitale produkter (Phase 6) — alt styret efter deploy-plan v2 (`deploy/RUNBOOK.md`), 29/11 AdSense-only beslutningen i `docs/ROADMAP.md` og Games Workshops IP-regler.
 
 ## Phases
 
 **Fasenummerering:**
-- Heltalsfaser (1–6): Planlagte milepælsfaser afledt af `docs/ROADMAP.md`.
+- Heltalsfaser (1–6): Planlagte milepælsfaser afledt af `docs/ROADMAP.md` (10/12).
 - Decimalfaser (fx 2.1): Akut indskudte rettelser ved behov (`INSERTED`).
 
 - [x] **Phase 1: Live Baseline og Begynder-post Drift-audit** - Read-only baseline af hele WordPress-sitet og fuld drift-analyse mellem live og repo.
-- [ ] **Phase 2: Affiliate-konti og CSV URL'er [owner]** - Ejer-oprettelse af Amazon/Wayland affiliate-konti og udfyldning af alle 34 `affiliate_url`-rækker.
-- [ ] **Phase 3: Release 1: Workbench Gear-tabeller og Redirection** - Redirect-plugin/modul, 34 `/go/` (307) redirects og kirurgisk canary-udrulning til 8 Workbench-guides.
-- [ ] **Phase 4: GDPR Cookie-samtykke og Kontaktside** - Cookie-samtykke-banner for GA4, offentlig kontaktformular/e-mail på `/contact/` og Site Editor-oprydning.
-- [ ] **Phase 5: Begynder-posts: Synkronisering og Kirurgiske Gear-tabeller** - Synkronisering af nyere live begynder-posts til repo samt IP-sikre starter-gear-tabeller.
-- [ ] **Phase 6: Nye menneskeskabte artikler og Udvalgte billeder** - Menneskeskabt "How to Paint Your First Miniature", revision af kladder og egne featured images.
+- [x] **Phase 2: Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight** - To 100 % GW-IP-frie guides (`wet-palette-diy` + `the-beacons`), WebP-diagrammer, `verify.py`-registrering og `tools/preflight_wave5.py`. (completed 2026-12-10)
+- [ ] **Phase 3: Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner]** - Ejer-gated live-deploy af v1.4.0/v2.1.0 plugins, 24+ WebP-billeder, opdateret indhold og Rank Math-metadata efter `deploy/RUNBOOK.md`.
+- [ ] **Phase 4: GDPR Cookie-samtykke (CMP-hook) og Kontaktside** - Cookie-samtykke-CMP koblet til `warpstorm_adsense_consent_ready` + GA4, offentlig kontaktvej på `/contact/` og Site Editor/wp-admin oprydning.
+- [ ] **Phase 5: Live-synkronisering og IP-sikring af nyere indhold (`ID 215–217`, `231–257`)** - Synkronisering af `ID 19–23`, oprydning/IP-sikring af nyere live-posts (`215–217`) og revision af de 17 kladder (`231–257`).
+- [ ] **Phase 6: Menneskeskabt guide (*How to Paint Your First Miniature*) og Egne Digitale Produkter** - Hennings menneskeskabte begynderguide samt originale PDF-malerguider og POD til Warpstorm-universet.
 
 ## Phase Details
 
@@ -26,90 +26,90 @@ Denne roadmap tager `https://warpstorm.online` fra verificeret live-baseline og 
 **Success Criteria** (hvad der skal være SANDT):
   1. Alle live posts (publicerede og kladder), sider, plugins, tema, kategorier og mediebibliotek er registreret read-only via Novamira uden eksponering af e-mails eller tokens.
   2. Drift mellem live og repo er dokumenteret for alle 5 begynder-posts (`ID 19–23`), de 8 Workbench-posts, de 4 Lore-posts samt nyere live-indhold (`ID 215–217` og 17 kladder).
-  3. Alle 8 `find`-blokke i `deploy/release1-gear-sections.json` er testet mod live-HTML og bekræftet kompatible (`expected_count: 1`), og side-slugs for `/contact/` og `/privacy-policy/` er verificeret.
+  3. Live side-slugs for `/contact/` og `/privacy-policy/` er verificeret read-only.
 **Plans**: 1 plan
 
 Plans:
-- [x] 01-01: Read-only live-baseline, drift-sammenligning (begynder/Workbench/Lore/sider) og Release 1 preflight-tjek
+- [x] 01-01: Read-only live-baseline, drift-sammenligning (begynder/Workbench/Lore/sider) og preflight-tjek
 
-### Phase 2: Affiliate-konti og CSV URL'er [owner]
-**Goal**: Sikre aktive affiliate-partnerkonti hos Amazon Associates og Wayland Games (samt valgfrit Element Games via Awin) og få udfyldt gyldige destinations-URL'er for alle 34 produkter i `docs/affiliate-links.csv`.
+### Phase 2: Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight
+**Goal**: Udarbejde de to 100 % GW-IP-frie Bølge 6-artikler (`wet-palette-diy` og `the-beacons`) med genererede `1200×675` WebP-billeder, opdatere `tools/verify.py` samt bygge og køre Bølge 5 pre-flight-værktøjet `tools/preflight_wave5.py` (`--offline` og `--live-readonly`) uden live-mutationer.
 **Depends on**: Phase 1
-**Requirements**: [AFF-01, AFF-02]
+**Requirements**: [WAVE6-01, WAVE6-02, PREF-01]
 **Success Criteria** (hvad der skal være SANDT):
-  1. Ejer har aktive affiliate-tags/konti hos Amazon Associates og Wayland Games (eller godkendt alternativ).
-  2. Alle 34 rækker i `docs/affiliate-links.csv` har en gyldig, ikke-tom `affiliate_url` uden `YOUR-AMAZON-TAG`-pladsholdere.
-**Plans**: 1 plan
+  1. `articles-v2/wet-palette-diy.md` og `html-v2/wet-palette-diy.html` (>= 1.450 ord, `Article` + `HowTo` + `FAQPage` JSON-LD, `1200×675` WebP <= 97 KB) indeholder nul GW-navne, -varemærker eller 40K-termer.
+  2. `articles-v2/the-beacons.md` og `html-v2/the-beacons.html` (>= 1.150 ord, `Article` + `FAQPage` JSON-LD, interne links til de 4 eksisterende Lore-artikler, `1200×675` WebP <= 97 KB) er 100 % original grimdark sci-fi uden GW/40K-termer.
+  3. `tools/verify.py` består grønt med alle 19 artikler og 17 live `META_IDS`, og `tools/preflight_wave5.py --offline` + `--live-readonly` verificerer både Bølge 5-artefakter og eksisterende live mål-ID'er uden mutationer.
+**Plans**: 1/1 plans complete
 
 Plans:
-- [ ] 02-01: Ejer-checkliste for affiliate-tilmelding og validering af udfyldt `docs/affiliate-links.csv`
+- [x] 02-01: Bølge 6 non-GW guides (`wet-palette-diy` + `the-beacons`), WebP-medier, `verify.py`-opdatering og `preflight_wave5.py`
 
-### Phase 3: Release 1: Workbench Gear-tabeller og Redirection
-**Goal**: Aktivere central 307-redirect-styring for alle 34 `/go/<produkt>/`-stier og udrulle Release 1 gear-tabeller med 38 `rel="sponsored nofollow noopener"`-links til alle 8 Workbench-guides via canary-metoden.
+### Phase 3: Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner]
+**Goal**: Udrulle de lokalt verificerede Bølge 5-opdateringer kirurgisk på `https://warpstorm.online` efter ejerens godkendelse og `deploy/RUNBOOK.md` (plugins v1.4.0/v2.1.0, 24+ WebP-medier, `html/`, `html-v2/`, `meta-updates/post-*.json` og `page-5`/`page-6`).
 **Depends on**: Phase 2
-**Requirements**: [REL1-01, REL1-02, REL1-03, REL1-04]
+**Requirements**: [DEP5-01, DEP5-02, DEP5-03]
 **Success Criteria** (hvad der skal være SANDT):
-  1. Et redirect-system (`Redirection`-plugin eller Rank Math Redirections) er aktivt på live og serverer HTTP `307` til de korrekte `affiliate_url`-mål på alle 34 `/go/<produkt>/`-stier.
-  2. Canary-artiklen `best-hobby-tools` (`ID 46`) er opdateret kirurgisk, W3TC-cachen er tømt, og den renderede side viser 4 kolonner, 6 `/go/`-links og fungerende `#gear`-anker uden horisontal overflow ved 375 px.
-  3. Alle 8 Workbench-posts (`ID 43–46, 48–49, 51–52`) er opdateret med JSON-backup, verificeret med 38 `/go/`-links i alt og dokumenteret i `articles/00-status.md`.
+  1. `warpstorm-adsense` v1.4.0 og `warpstorm-setup` v2.1.0 er aktive live; 40K-begynderguider udelader AdSense-scriptet via `warpstorm_adsense_is_excluded()`, og mobilmenu + typografi i `dark-industrial.css` fungerer ved 375 px bredde.
+  2. De 24 Bølge 5 WebP-billeder er uploadet til live mediebiblioteket og tildelt som udvalgte billeder på Workbench/Lore og begynder-posts.
+  3. Canary-artiklen `best-hobby-tools` (`ID 46`) og de øvrige 16 Bølge 5-artikler + `meta-updates/post-*.json` er opdateret kirurgisk med JSON-backup, W3TC cache purge og verificeret uden afklippede Rank Math-titler eller affiliate-rester.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: Installér/aktivér redirect-håndtering, opret 34 `/go/` 307-redirects og kør preflight + JSON-backup
-- [ ] 03-02: Canary-udrulning (`ID 46`), batch-udrulning af øvrige 7 Workbench-guides, cache purge og fuld verifikation
+- [ ] 03-01: Ejer-godkendt upload/aktivering af `warpstorm-adsense.zip` v1.4.0, `warpstorm-setup.zip` v2.1.0 og WebP-medier
+- [ ] 03-02: Kirurgisk deploy af `html/`, `html-v2/`, `meta-updates/` og `page-5`/`page-6` via canary (`ID 46`), W3TC cache purge og live verifikation
 
-### Phase 4: GDPR Cookie-samtykke og Kontaktside
-**Goal**: Bringe `https://warpstorm.online` i overensstemmelse med EU/dansk GDPR for Google Analytics 4, etablere en fungerende kontaktvej på `/contact/` og rydde op i mindre live-navigation/hub-detaljer.
-**Depends on**: Phase 1
-**Requirements**: [COMP-01, COMP-02, COMP-03]
-**Success Criteria** (hvad der skal være SANDT):
-  1. Besøgende fra EU/Danmark møder et fungerende cookie-samtykke-banner, og GA4-sporing (`Site Kit` / `Meow Analytics` / evt. GTM) afventer gyldigt samtykke.
-  2. `/contact/` (`ID 13`) tilbyder en reel kontaktformular eller offentlig kontaktadresse, der matcher henvisningerne i `/privacy-policy/` og `/terms-conditions/`.
-  3. Gutenberg-navigation i Extendable, `/latest/` (`ID 17`) vs. `/start-here/` (`ID 212`), `Workbench Hub` (`ID 78`) og Novamira-adgangspolitik er afklaret og opdateret.
-**Plans**: 2 plans
-
-Plans:
-- [ ] 04-01: Valg, installation og konfiguration af cookie-samtykke-plugin med GA4-samtykkeintegration
-- [ ] 04-02: Opsætning af offentlig kontaktformular/-adresse på `/contact/` og Site Editor-/hub-oprydning
-
-### Phase 5: Begynder-posts: Synkronisering og Kirurgiske Gear-tabeller
-**Goal**: Synkronisere live-udgaverne af de 5 begynder-posts (`ID 19–23`), nyere live-posts (`ID 215–217`) og `kitbashing-guide.md` tilbage i repositoryet og derefter tilføje IP-sikre starter-udstyrstabeller (uden GW-navne) på begynder-guiderne.
+### Phase 4: GDPR Cookie-samtykke (CMP-hook) og Kontaktside
+**Goal**: Bringe `https://warpstorm.online` i overensstemmelse med EU/dansk GDPR for både Google AdSense (`warpstorm_adsense_consent_ready`) og GA4, etablere en reel kontaktvej på `/contact/` og rydde op i mindre wp-admin/Site Editor-detaljer.
 **Depends on**: Phase 3
-**Requirements**: [BEG-01, BEG-02, BEG-03]
+**Requirements**: [GDPR-01, GDPR-02, GDPR-03]
 **Success Criteria** (hvad der skal være SANDT):
-  1. Repositoryets `articles/`, `articles-v2/kitbashing-guide.md` og kanoniske JSON-kilder matcher det verificerede live-indhold uden at udvide `warpstorm/`-spejlet.
-  2. De 5 begynder-posts (`ID 19–23`) indeholder nye starter-gear-tabeller med udelukkende generiske/tredjepartsprodukter og gyldige `/go/`-307-redirects.
-  3. Alle opdaterede begynder-posts er verificeret renderede efter W3TC cache purge med intakt affiliate-disclosure og GW-disclaimer.
+  1. En valgt CMP (cookie-samtykke-banner) styrer både `warpstorm_adsense_consent_ready` i `warpstorm-adsense.php` v1.4.0 og GA4 (`Site Kit` / `Meow Analytics` / GTM).
+  2. `/contact/` (`ID 13`) tilbyder en fungerende kontaktformular eller offentlig funktionsmail (`contact@warpstorm.online`) i tråd med `/privacy-policy/` (`ID 15`).
+  3. Gutenberg-navigation i Extendable, `Workbench Hub` (`ID 78`), `/latest/` (`ID 17`) vs. `/start-here/` (`ID 212`) og deaktivering af `Novamira` når ubrugt er afklaret og udført.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 05-01: Hent og synkronisér live begynder-posts (`ID 19–23`), `ID 215–217` og `kitbashing-guide.md` til repo
-- [ ] 05-02: Design IP-sikre starter-gear-tabeller, opret nye `/go/`-redirects og rul ud kirurgisk på `ID 19–23`
+- [ ] 04-01: Valg, installation og CMP-kobling på `warpstorm_adsense_consent_ready` + GA4
+- [ ] 04-02: Opsætning af offentlig kontaktformular/-adresse på `/contact/` og Site Editor-/wp-admin-oprydning
 
-### Phase 6: Nye menneskeskabte artikler og Udvalgte billeder
-**Goal**: Publicere den første nye menneskeskabte guide (*How to Paint Your First Miniature*), kvalitetssikre de 17 kladder og nyere poster for menneskeligt forfatterskab/IP-compliance og tilføje egne udvalgte billeder på alle manglende artikler.
+### Phase 5: Live-synkronisering og IP-sikring af nyere indhold (`ID 215–217`, `231–257`)
+**Goal**: Synkronisere eventuelle live-forskelle på begynder-posts (`ID 19–23`), IP-sikre og rense de 3 udokumenterede live-posts fra 28/11 (`ID 215–217`) samt auditere de 17 tynde live-kladder (`ID 231–257`, inkl. `ID 233` og `ID 235`).
+**Depends on**: Phase 3
+**Requirements**: [SYNC-01, SYNC-02]
+**Success Criteria** (hvad der skal være SANDT):
+  1. `ID 215–217` er renset for tomme affiliate-disclosures, udstyret med tydelig GW non-affiliation disclaimer og synkroniseret til repoets sandhedskilder.
+  2. Begynder-posts (`ID 19–23`) har verificeret `_warpstorm_disable_ads`/kategori-ekskludering på live og 100 % paritet med `articles/` + `html/`.
+  3. Alle 17 live-kladder (`ID 231–257`) er kategoriseret efter menneskelig forfatning vs. Bølge 6-klar (`ID 233`, `ID 235`), uden utilsigtet publicering.
+**Plans**: 2 plans
+
+Plans:
+- [ ] 05-01: Synkronisering af `ID 19–23` og IP-rensning/repo-import af `ID 215–217`
+- [ ] 05-02: Revision og kladdekontrol for `ID 231–257` (kobling af Bølge 6-kladder `233`/`235` efter ejer-godkendelse)
+
+### Phase 6: Menneskeskabt guide (*How to Paint Your First Miniature*) og Egne Digitale Produkter
+**Goal**: Publicere Hennings menneskeskabte begynderguide (*How to Paint Your First Miniature*, baseret på `ID 231`) og forberede egne digitale produkter (PDF-malerguider/POD) til det originale Warpstorm-univers.
 **Depends on**: Phase 5
-**Requirements**: [CONT-01, CONT-02, CONT-03]
+**Requirements**: [CONT-01, CONT-02]
 **Success Criteria** (hvad der skal være SANDT):
-  1. *How to Paint Your First Miniature* er skrevet/redigeret menneskeligt, publiceret med SEO-metadata og sammenkoblet fra begynder-guiderne.
-  2. Alle eksisterende kladder (`ID 231–257`) og `ID 215–217` er gennemgået mod reglen om menneskeskabt 40K-indhold og fuld GW-disclaimer før eventuel udgivelse.
-  3. De 12 Workbench-/Lore-posts (samt `ID 215–217`) har originale, Imagify-optimerede `featured_media`-billeder med beskrivende alt-tekst.
+  1. *How to Paint Your First Miniature* er skrevet/redigeret menneskeligt af Henning, publiceret med SEO-metadata, intern linkstruktur og aktiv AdSense-ekskludering.
+  2. Koncept og produktkatalog for egne PDF-malerguider/farveskemaer (Gumroad/Payhip) samt print-on-demand til *Industrial Zealots*, *Void Nomads* og *Corrupt Cults* er klarlagt uden GW-IP og uden WooCommerce.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 06-01: Menneskelig forfatning/redigering og publicering af *How to Paint Your First Miniature* samt IP-/kladderevision
-- [ ] 06-02: Upload og tildeling af egne udvalgte billeder (`featured_media`) med alt-tekst til Workbench, Lore og nyere poster
+- [ ] 06-01: Hennings menneskeskabte forfatning og udgivelse af *How to Paint Your First Miniature* (`ID 231`)
+- [ ] 06-02: Forberedelse af originale Warpstorm PDF-malerguider og POD-produkter (Gumroad/Payhip)
 
 ## Progress
 
 **Eksekveringsrækkefølge:**
-Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 4 er teknisk uafhængig af Phase 2–3 og kan afvikles sideløbende med ejerens affiliate-godkendelse).
+Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 afventer ejerens godkendelse af live WordPress-deploy efter `deploy/RUNBOOK.md`).
 
 | Phase | Plans Complete | Status | Completed |
-|-------|----------------|--------|-----------|
+|---|---|---|---|
 | 1. Live Baseline og Begynder-post Drift-audit | 1/1 | Complete | 2026-12-10 |
-| 2. Affiliate-konti og CSV URL'er [owner] | 0/1 | Not started | - |
-| 3. Release 1: Workbench Gear-tabeller og Redirection | 0/2 | Not started | - |
+| 2. Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight | 1/1 | Complete    | 2026-12-10 |
+| 3. Bølge 5 Kirurgisk Deploy [owner] | 0/2 | Not started | - |
 | 4. GDPR Cookie-samtykke og Kontaktside | 0/2 | Not started | - |
-| 5. Begynder-posts: Synkronisering og Kirurgiske Gear-tabeller | 0/2 | Not started | - |
-| 6. Nye menneskeskabte artikler og Udvalgte billeder | 0/2 | Not started | - |
+| 5. Live-synkronisering og IP-sikring af nyere indhold | 0/2 | Not started | - |
+| 6. Menneskeskabt guide og Egne Digitale Produkter | 0/2 | Not started | - |

@@ -1,12 +1,20 @@
 ---
-gsd_state_version: '1.0'
+gsd_state_version: "1.0"
+milestone: v1.4.0
+current_phase: 03
+current_phase_name: Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner]
 status: planning
+stopped_at: Phase 2 complete, ready to plan Phase 03
+last_updated: "2026-12-10T11:26:40.167Z"
+last_activity: 2026-12-10
+last_activity_desc: Phase 2 complete, transitioned to Phase 03
+state_head: 206bf64886f82bcd79f08079380ea3a06c93fd0b
 progress:
   total_phases: 6
-  completed_phases: 1
-  total_plans: 10
-  completed_plans: 1
-  percent: 10
+  completed_phases: 2
+  total_plans: 2
+  completed_plans: 2
+  percent: 33
 ---
 
 # Projektstatus (Project State)
@@ -15,30 +23,31 @@ progress:
 
 Se: `.planning/PROJECT.md` (opdateret 2026-12-10)
 
-**Core value:** Praktiske, IP-sikre Warhammer 40K-begynderguides og hobbyvejledninger på engelsk, der konverterer til indtægt på ikke-40K hobbyudstyr/indhold og egne Warpstorm-produkter uden at bryde GW's IP eller overskrive live-ændringer.
-**Current focus:** Phase 2: Affiliate-konti og CSV URL'er [owner] (inkl. afklaring mod PR #4's AdSense-only beslutning)
+**Core value:** Praktiske, IP-sikre Warhammer 40K-begynderguides, hobbyvejledninger og originalt Warpstorm sci-fi-indhold på engelsk, finansieret via GW-sikker Google AdSense (`warpstorm-adsense` v1.4.0) på ikke-40K-indhold og senere egne digitale produkter — uden at bryde GW's IP eller overskrive live-ændringer.
+**Current focus:** Phase 3: Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner]
 
 ## Current Position
 
-Phase: 2 of 6 (Affiliate-konti og CSV URL'er [owner])
-Plan: 0 of 1 in current phase
+Phase: 03 of 6 (Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner])
+Plan: Not started
 Status: Ready to plan
-Last activity: 2026-12-10 — Phase 1 read-only live-audit gennemført og rebased på PR #4 (`dd653d7`)
+Last activity: 2026-12-10 — Phase 2 complete, transitioned to Phase 03
 
-Progress: [█░░░░░░░░░] 10%
+Progress: [███░░░░░░░] 33%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 15 min
-- Total execution time: 0.25 hours
+- Total plans completed: 2
+- Average duration: 17 min
+- Total execution time: 0.55 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |---|---|---|---|
-| 1 | 1/1 | 15 min | 15 min |
+| 1 | 1/1 | 18 min | 18 min |
+| 2 | 1/1 | 15 min | 15 min |
 
 *Opdateres efter hver gennemført plan*
 
@@ -46,19 +55,18 @@ Progress: [█░░░░░░░░░] 10%
 
 ### Decisions
 
-- [Phase 1]: Release 1 preflight er 8/8 grøn mod live (`deploy/release1-gear-sections.json` matcher nøjagtig 1 gang på alle 8 Workbench-posts).
-- [Phase 1 / PR #4]: `origin/main` (`dd653d7`) ryddede op i `warpstorm/`-spejlet, tilføjede `tools/verify.py` (kører grønt) og ændrede `docs/ROADMAP.md` til AdSense-only (`warpstorm-adsense` v1.4.0) + udvidede 17 artikler lokalt; intet fra `dd653d7` er endnu deployet live.
-- [Phase 1]: `Privacy Policy` (`ID 15`) ligger allerede på `/privacy-policy/` på live; `Contact` (`ID 13`) mangler stadig formular/e-mail.
-- [Phase 1]: Live har 3 udokumenterede publicerede posts (`ID 215–217`, mangler GW-footer) og 17 tynde kladder (`ID 231–257`), der kræver menneskelig revision før Phase 5/6.
+- [Phase 1]: Read-only live-audit viste 20 publicerede posts (`19–23`, `43–54`, `215–217`), 17 kladder (`231–257`), 10 sider og 12 JPG-medier (`163–174`).
+- [Phase 1 / PR #4]: Den autoritative 29/11-beslutning i `docs/ROADMAP.md` (10/12) fastlægger **AdSense-only** på ikke-40K-indhold (`warpstorm-adsense` v1.4.0) + fremtidige egne digitale produkter; affiliate-konti og `/go/`-redirects er fravalgt.
+- [Phase 2]: Bølge 6-guiderne *Wet Palette DIY* og *The Beacons* udarbejdes 100 % uden GW/40K-termer; *How to Paint Your First Miniature* (`ID 231`) forbeholdes menneskelig forfatning ved Henning i Phase 6.
 
 ### Pending Todos
 
-- Ejer (Henning): Afklare monetiseringsspor (fastholde Affiliate-konti + `docs/affiliate-links.csv` i Phase 2–3 eller køre PR #4's AdSense-only Bølge 5-deploy) og evt. oprette Amazon Associates + Wayland Games konti.
+- Ejer (Henning): Godkende og køre ejer-gated Bølge 5 kirurgisk deploy (Phase 3) efter `deploy/RUNBOOK.md`, vælge cookie-samtykke-CMP til `warpstorm_adsense_consent_ready` + GA4 (Phase 4) og skrive/redigere *How to Paint Your First Miniature* (Phase 6).
 
 ### Blockers/Concerns
 
-- **Ejer-blokering i Phase 2 (`[owner]`):** Release 1 affiliate-udrulning afventer ejerens konti/CSV-URL'er samt endelig bekræftelse af Affiliate vs. PR #4 (`dd653d7`) AdSense-only retning.
-- **GDPR (Phase 4):** GA4 (`Site Kit` + `Meow Analytics`) kører live uden cookie-samtykke-banner (kan planlægges sideløbende med Phase 2).
+- **Ejer-gate før live-mutationer (Phase 3):** Ingen live WordPress-mutationer må køres uden eksplicit ejergodkendelse (og `Novamira` AI Approvals ON).
+- **GDPR (Phase 4):** GA4 (`Site Kit` + `Meow Analytics`) kører live uden cookie-samtykke-CMP.
 
 ## Deferred Items
 
@@ -68,6 +76,6 @@ Progress: [█░░░░░░░░░] 10%
 
 ## Session Continuity
 
-Last session: 2026-12-10 03:26
-Stopped at: Phase 1 afsluttet, rebased på PR #4 (`dd653d7`) og verificeret; avanceret til Phase 2 (`[owner]`)
+Last session: 2026-12-10 11:20
+Stopped at: Phase 2 complete, ready to plan Phase 03
 Resume file: None

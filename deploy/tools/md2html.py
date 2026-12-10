@@ -36,6 +36,7 @@ WORKBENCH_SLUGS = {
     "kitbashing-guide",
     "object-source-lighting",
     "rust-and-battle-damage",
+    "wet-palette-diy",
 }
 
 CATS = {

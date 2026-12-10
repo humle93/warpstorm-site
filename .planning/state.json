@@ -1,0 +1,43 @@
+{
+  "contract": "1.0.0",
+  "flavor": "core",
+  "milestone": "v1.4.0",
+  "phases": [
+    {
+      "number": "1",
+      "name": "Live Baseline og Begynder-post Drift-audit",
+      "status": "complete"
+    },
+    {
+      "number": "2",
+      "name": "Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight",
+      "status": "complete"
+    },
+    {
+      "number": "3",
+      "name": "Bølge 5 Kirurgisk Deploy [owner]",
+      "status": "pending"
+    },
+    {
+      "number": "4",
+      "name": "GDPR Cookie-samtykke og Kontaktside",
+      "status": "pending"
+    },
+    {
+      "number": "5",
+      "name": "Live-synkronisering og IP-sikring af nyere indhold",
+      "status": "pending"
+    },
+    {
+      "number": "6",
+      "name": "Menneskeskabt guide og Egne Digitale Produkter",
+      "status": "pending"
+    }
+  ],
+  "next": {
+    "command": "/gsd-progress --next",
+    "label": "Advance to the next step (plan phase 03)",
+    "reason": "Phase 3 of 6 — needs a plan"
+  },
+  "updated_at": "2026-12-10T11:26:40.195Z"
+}

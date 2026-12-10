@@ -260,6 +260,114 @@ def gen_featured(slug: str) -> Image.Image:
                       fill=(35, 30, 48), outline=(0, 240, 255) if idx == 6 else (138, 63, 252))
             d.line([(cx - hl - 60, cy + 3), (cx - hl, cy + 3)], fill=(80, 55, 130), width=1)
 
+    elif slug == "wet-palette-diy":
+        img = make_base_canvas(seed, (10, 8, 18), (18, 13, 28))
+        img = add_glow(img, (580, 355), 310, (0, 220, 255), 0.42)
+        img = add_glow(img, (440, 320), 260, (138, 63, 252), 0.48)
+        d = ImageDraw.Draw(img)
+        # Subtle workbench grid
+        for x in range(0, w, 48):
+            d.line([(x, 0), (x, h)], fill=(24, 19, 36), width=1)
+        for y in range(0, h, 48):
+            d.line([(0, y), (w, y)], fill=(24, 19, 36), width=1)
+
+        # Layer 1: Dark airtight tray base (bottom isometric/angled card)
+        d.rounded_rectangle([180, 400, 960, 560], radius=18, fill=(24, 19, 38), outline=(138, 63, 252), width=3)
+        d.rounded_rectangle([205, 420, 935, 540], radius=12, fill=(17, 13, 27), outline=(61, 44, 82), width=2)
+
+        # Layer 2: Hydrated sponge slab + copper antimicrobial disc
+        d.rounded_rectangle([225, 345, 915, 475], radius=12, fill=(24, 48, 72), outline=(0, 210, 245), width=2)
+        for sx in range(250, 900, 28):
+            for sy in range(365, 462, 22):
+                if (sx + sy) % 3 == 0:
+                    d.ellipse([sx - 3, sy - 3, sx + 3, sy + 3], fill=(40, 92, 128))
+        # Copper antimicrobial disc tucked in sponge corner
+        d.ellipse([785, 372, 875, 452], fill=(168, 86, 44), outline=(228, 148, 92), width=3)
+        d.ellipse([802, 388, 858, 436], fill=(196, 109, 62), outline=(242, 180, 128), width=1)
+
+        # Upward vapor-hydration micro-droplets between sponge and parchment
+        for dx in range(275, 760, 58):
+            d.line([(dx, 355), (dx, 305)], fill=(0, 240, 255), width=2)
+            d.polygon([(dx, 296), (dx - 6, 309), (dx + 6, 309)], fill=(0, 240, 255))
+
+        # Layer 3: Semi-permeable unbleached parchment membrane
+        d.polygon([(210, 165), (930, 165), (960, 295), (240, 295)], fill=(216, 206, 224), outline=(166, 155, 184), width=2)
+        d.polygon([(905, 165), (930, 165), (955, 220)], fill=(178, 164, 198))
+
+        # Blended acrylic paint wells + gradient smear on parchment
+        swatches = [
+            (315, 225, 36, (138, 63, 252)),
+            (435, 232, 32, (0, 225, 255)),
+            (565, 226, 34, (196, 109, 62)),
+            (695, 234, 30, (238, 228, 248)),
+        ]
+        for px, py, pr, col in swatches:
+            d.ellipse([px - pr - 6, py - pr // 2 - 4, px + pr + 6, py + pr // 2 + 4], fill=(190, 180, 204))
+            d.ellipse([px - pr, py - pr // 2, px + pr, py + pr // 2], fill=col)
+
+        # Smooth wet-blend ribbon between cyan and violet
+        for step in range(44):
+            t = step / 43.0
+            rx = int(345 + t * 115)
+            ry = 258
+            rc = (int(138 * (1 - t) + 0 * t), int(63 * (1 - t) + 225 * t), int(252 * (1 - t) + 255 * t))
+            d.ellipse([rx - 10, ry - 7, rx + 10, ry + 7], fill=rc)
+
+        # Precision brush handle silhouette resting right
+        d.line([(975, 505), (1095, 155)], fill=(196, 109, 62), width=10)
+        d.line([(1082, 192), (1106, 122)], fill=(220, 228, 240), width=7)
+        d.line([(1100, 138), (1114, 98)], fill=(0, 240, 255), width=3)
+
+    elif slug == "the-beacons":
+        img = make_base_canvas(seed, (7, 5, 14), (16, 10, 30))
+        img = add_glow(img, (600, 220), 340, (138, 63, 252), 0.65)
+        for bx, by, rad in [(250, 270, 145), (600, 185, 185), (950, 295, 145)]:
+            img = add_glow(img, (bx, by), rad, (0, 240, 255), 0.72)
+
+        d = ImageDraw.Draw(img)
+        # Swirling rift harmonic arcs in deep space
+        for idx in range(9):
+            rx = 220 + idx * 55
+            ry = 75 + idx * 24
+            col = (138, 63, 252) if idx % 2 == 0 else (45, 125, 165)
+            d.arc([600 - rx, 190 - ry, 600 + rx, 190 + ry], start=190, end=355, fill=col, width=2)
+
+        # Triangulation beams linking the three Anchor Beacon spires
+        nodes = [(250, 270), (600, 185), (950, 295)]
+        for i in range(len(nodes)):
+            x1, y1 = nodes[i]
+            x2, y2 = nodes[(i + 1) % len(nodes)]
+            d.line([(x1, y1), (x2, y2)], fill=(0, 240, 255), width=3)
+            d.line([(x1, y1 + 4), (x2, y2 + 4)], fill=(177, 74, 238), width=1)
+
+        # Three dark-industrial orbital monolith spires (no text, no GW icons)
+        spire_specs = [
+            (250, 270, 42, 620),
+            (600, 185, 56, 650),
+            (950, 295, 42, 620),
+        ]
+        for cx, core_y, half_w, bottom_y in spire_specs:
+            # Outer hull tower
+            d.polygon(
+                [
+                    (cx - half_w // 2, core_y + 30),
+                    (cx + half_w // 2, core_y + 30),
+                    (cx + half_w, bottom_y),
+                    (cx - half_w, bottom_y),
+                ],
+                fill=(22, 18, 34),
+                outline=(78, 58, 108),
+            )
+            # Crown prongs framing the beacon core
+            d.polygon([(cx - half_w // 2, core_y + 30), (cx - half_w // 2 - 12, core_y - 42), (cx - 12, core_y - 12)], fill=(30, 24, 46), outline=(196, 109, 62))
+            d.polygon([(cx + half_w // 2, core_y + 30), (cx + half_w // 2 + 12, core_y - 42), (cx + 12, core_y - 12)], fill=(30, 24, 46), outline=(196, 109, 62))
+            # Copper structural bands
+            for band_y in range(core_y + 85, bottom_y - 40, 75):
+                d.line([(cx - half_w + 10, band_y), (cx + half_w - 10, band_y)], fill=(196, 109, 62), width=3)
+            # Luminous cyan resonance core
+            d.ellipse([cx - 22, core_y - 22, cx + 22, core_y + 22], fill=(0, 220, 255), outline=(220, 255, 255), width=2)
+            d.ellipse([cx - 10, core_y - 10, cx + 10, core_y + 10], fill=(235, 255, 255))
+
     else:
         img = make_base_canvas(seed)
 
@@ -267,13 +375,21 @@ def gen_featured(slug: str) -> Image.Image:
 
 
 def main() -> None:
-    FEATURED_DIR.mkdir(parents=True, exist_ok=True)
-    beg = convert_beginner_images()
-    print(f"Converted {len(beg)} beginner images to WebP:")
-    for name, sz in beg:
-        print(f"  {name}: {sz} bytes")
+    import argparse
 
-    slugs = [
+    parser = argparse.ArgumentParser(description="Convert beginner JPGs and generate featured WebP images.")
+    parser.add_argument("--slug", action="append", help="Generate only the specified featured slug(s).")
+    parser.add_argument("--skip-beginner", action="store_true", help="Skip beginner JPG->WebP conversion.")
+    args = parser.parse_args()
+
+    FEATURED_DIR.mkdir(parents=True, exist_ok=True)
+    if not args.skip_beginner:
+        beg = convert_beginner_images()
+        print(f"Converted {len(beg)} beginner images to WebP:")
+        for name, sz in beg:
+            print(f"  {name}: {sz} bytes")
+
+    all_slugs = [
         "3d-printed-terrain",
         "airbrush-for-beginners",
         "best-hobby-tools",
@@ -282,18 +398,28 @@ def main() -> None:
         "kitbashing-guide",
         "object-source-lighting",
         "rust-and-battle-damage",
+        "wet-palette-diy",
         "chaotic-factions",
         "lost-expedition-stories",
+        "the-beacons",
         "warp-travel-explained",
         "what-is-the-warpstorm",
     ]
-    print("Generated 12 featured WebP images:")
+    slugs = args.slug if args.slug else all_slugs
+    wave6_slugs = {"wet-palette-diy", "the-beacons"}
+    print(f"Generated {len(slugs)} featured WebP images:")
     for slug in slugs:
         im = gen_featured(slug)
         out = FEATURED_DIR / f"{slug}.webp"
-        sz = save_webp_under_limit(im, out, MAX_FEATURED_BYTES)
+        limit = 97 * 1024 if slug in wave6_slugs else MAX_FEATURED_BYTES
+        sz = save_webp_under_limit(im, out, limit)
         print(f"  featured/{slug}.webp: {im.size} {im.mode} {sz} bytes")
+        if slug in wave6_slugs:
+            root_out = IMAGES_DIR / f"{slug}.webp"
+            root_sz = save_webp_under_limit(im, root_out, limit)
+            print(f"  {slug}.webp: {im.size} {im.mode} {root_sz} bytes")
 
 
 if __name__ == "__main__":
     main()
+

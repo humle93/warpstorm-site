@@ -34,13 +34,49 @@ WORKBENCH_SLUGS = [
     "kitbashing-guide",
     "object-source-lighting",
     "rust-and-battle-damage",
+    "wet-palette-diy",
 ]
 
 LORE_SLUGS = [
     "chaotic-factions",
     "lost-expedition-stories",
+    "the-beacons",
     "warp-travel-explained",
     "what-is-the-warpstorm",
+]
+
+WAVE6_WORKBENCH_SLUGS = {"wet-palette-diy"}
+WAVE6_LORE_SLUGS = {"the-beacons"}
+WAVE6_NON_GW_SLUGS = WAVE6_WORKBENCH_SLUGS | WAVE6_LORE_SLUGS
+
+GW_FORBIDDEN_PATTERNS = [
+    r"\bgames\s+workshop\b",
+    r"\bwarhammer\b",
+    r"\b40k\b",
+    r"40,000",
+    r"\bcitadel\b",
+    r"\bnuln\s+oil\b",
+    r"\bagrax\s+earthshade\b",
+    r"\bleadbelcher\b",
+    r"\bimperium\b",
+    r"\bimperial\b",
+    r"\bastronomican\b",
+    r"\bpsykers?\b",
+    r"\bgellar\b",
+    r"\bastartes\b",
+    r"\bspace\s+marines?\b",
+    r"\bnecrons?\b",
+    r"\btyranids?\b",
+    r"\borks?\b",
+    r"\beldar\b",
+    r"\bchaos\b",
+    r"\bemperor\b",
+    r"\bterra\b",
+    r"\bcadia\b",
+    r"\bhorus\b",
+    r"\bbolter\b",
+    r"\bempyrean\b",
+    r"\bnavigators?\b",
 ]
 
 EXPECTED_IMAGE_BASES = [
@@ -83,6 +119,8 @@ BEGINNER_IMAGES_MAP = {
     ],
 }
 
+# Existing 17 published WordPress posts with Rank Math meta payloads in meta-updates/.
+# Wave 6 repo drafts (wet-palette-diy, the-beacons) are not yet published live and do not carry live post-*.json IDs.
 META_IDS = [19, 20, 21, 22, 23] + list(range(43, 55))
 LORE_META_IDS = [47, 50, 53, 54]
 
@@ -225,12 +263,18 @@ def check_articles(errors: list[str]) -> dict[str, int]:
 
     for rel, kind in all_html:
         path = ROOT / rel
+        slug = Path(rel).stem
         if not path.exists():
             errors.append(f"Missing article HTML: {rel}")
             continue
 
         txt = path.read_text(encoding="utf-8")
         low = txt.lower()
+
+        if kind in ("workbench", "lore"):
+            md_path = ROOT / f"articles-v2/{slug}.md"
+            if not md_path.exists():
+                errors.append(f"Missing Markdown source: articles-v2/{slug}.md")
 
         # 1. No H1 inside body
         if re.search(r"<h1[\s>]", txt, flags=re.I):
@@ -272,6 +316,29 @@ def check_articles(errors: list[str]) -> dict[str, int]:
             if gw_prod in low:
                 errors.append(f"{rel}: mentions GW/Citadel product name {gw_prod!r}")
 
+        # 6b. Strict 100% GW-IP-free check on Wave 6 articles (both MD & HTML)
+        if slug in WAVE6_NON_GW_SLUGS:
+            sources_to_scan = [(rel, txt)]
+            md_path = ROOT / f"articles-v2/{slug}.md"
+            if md_path.exists():
+                sources_to_scan.append((f"articles-v2/{slug}.md", md_path.read_text(encoding="utf-8")))
+            for src_label, src_body in sources_to_scan:
+                for pat in GW_FORBIDDEN_PATTERNS:
+                    m = re.search(pat, src_body, flags=re.I)
+                    if m:
+                        errors.append(f"{src_label}: Wave 6 IP violation — forbidden GW/40K term {m.group(0)!r}")
+
+        # 6c. Internal links check for The Beacons
+        if slug == "the-beacons":
+            for target_link in (
+                "/what-is-the-warpstorm/",
+                "/warp-travel-explained/",
+                "/chaotic-factions/",
+                "/lost-expedition-stories/",
+            ):
+                if target_link not in txt:
+                    errors.append(f"{rel}: missing required Lore internal link {target_link}")
+
         # 7. JSON-LD checks
         ld_types = collect_ld_json_types(txt, errors, rel)
         if "Article" not in ld_types:
@@ -286,14 +353,21 @@ def check_articles(errors: list[str]) -> dict[str, int]:
         word_counts[rel] = wc
         if kind == "beginner" and wc < 850:
             errors.append(f"{rel}: word count {wc} < 850")
+        elif slug == "wet-palette-diy" and wc < 1450:
+            errors.append(f"{rel}: Wave 6 word count {wc} < 1450")
         elif kind == "workbench" and wc < 1100:
             errors.append(f"{rel}: word count {wc} < 1100")
+        elif slug == "the-beacons" and wc < 1150:
+            errors.append(f"{rel}: Wave 6 word count {wc} < 1150")
         elif kind == "lore" and wc < 950:
             errors.append(f"{rel}: word count {wc} < 950")
 
-        # 9. GW non-affiliation disclaimer
+        # 9. Non-affiliation disclaimer
         if kind in ("beginner", "workbench"):
-            if "games workshop" not in low or "not affiliated" not in low:
+            if slug in WAVE6_WORKBENCH_SLUGS:
+                if "not affiliated" not in low:
+                    errors.append(f"{rel}: missing independent non-affiliation disclaimer")
+            elif "games workshop" not in low or "not affiliated" not in low:
                 errors.append(f"{rel}: missing Games Workshop non-affiliation disclaimer")
         elif kind == "lore":
             if "not affiliated" not in low:
@@ -308,7 +382,6 @@ def check_articles(errors: list[str]) -> dict[str, int]:
             if rel in BEGINNER_IMAGES_MAP:
                 expected_imgs = BEGINNER_IMAGES_MAP[rel]
             else:
-                slug = Path(rel).stem
                 expected_imgs = [f"featured/{slug}.webp"]
 
             srcs = [im.get("src", "") for im in parser.imgs]
@@ -361,8 +434,10 @@ def check_meta(errors: list[str]) -> None:
                 errors.append(f"{p.relative_to(ROOT)}: Lore meta still contains Warhammer 40K reference")
 
 
-def check_images(errors: list[str]) -> None:
+def check_images(errors: list[str]) -> int:
+    checked = 0
     max_bytes = 150 * 1024
+    wave6_max_bytes = 97 * 1024
     for name in EXPECTED_IMAGE_BASES:
         p = ROOT / "images" / name
         if not p.exists():
@@ -374,6 +449,7 @@ def check_images(errors: list[str]) -> None:
         with Image.open(p) as im:
             if im.format != "WEBP" or im.mode != "RGB":
                 errors.append(f"images/{name}: invalid format/mode ({im.format}/{im.mode})")
+        checked += 1
 
     for slug in WORKBENCH_SLUGS + LORE_SLUGS:
         p = ROOT / "images/featured" / f"{slug}.webp"
@@ -381,11 +457,30 @@ def check_images(errors: list[str]) -> None:
             errors.append(f"Missing featured WebP image: images/featured/{slug}.webp")
             continue
         size = p.stat().st_size
-        if size > max_bytes:
-            errors.append(f"images/featured/{slug}.webp: size {size} bytes > 150 KB")
+        limit = wave6_max_bytes if slug in WAVE6_NON_GW_SLUGS else max_bytes
+        if size > limit:
+            errors.append(f"images/featured/{slug}.webp: size {size} bytes > {limit} bytes")
         with Image.open(p) as im:
             if im.format != "WEBP" or im.mode != "RGB":
                 errors.append(f"images/featured/{slug}.webp: invalid format/mode ({im.format}/{im.mode})")
+            if im.size != (1200, 675):
+                errors.append(f"images/featured/{slug}.webp: invalid size {im.size}, expected (1200, 675)")
+        checked += 1
+
+        if slug in WAVE6_NON_GW_SLUGS:
+            root_img = ROOT / "images" / f"{slug}.webp"
+            if not root_img.exists():
+                errors.append(f"Missing Wave 6 WebP image: images/{slug}.webp")
+            else:
+                rsz = root_img.stat().st_size
+                if rsz > wave6_max_bytes:
+                    errors.append(f"images/{slug}.webp: size {rsz} bytes > 97 KB")
+                with Image.open(root_img) as rim:
+                    if rim.format != "WEBP" or rim.mode != "RGB" or rim.size != (1200, 675):
+                        errors.append(f"images/{slug}.webp: invalid spec ({rim.format}/{rim.mode}/{rim.size})")
+                checked += 1
+
+    return checked
 
 
 def check_zip_parity(errors: list[str], src_dir: Path, zip_path: Path, prefix: str) -> None:
@@ -420,7 +515,7 @@ def main() -> int:
     check_security_and_cleanup(errors)
     word_counts = check_articles(errors)
     check_meta(errors)
-    check_images(errors)
+    img_count = check_images(errors)
     check_zip_parity(
         errors,
         ROOT / "adsense/warpstorm-adsense",
@@ -440,7 +535,12 @@ def main() -> int:
             print(f" - {e}")
         return 1
 
-    print("ALL VERIFY CHECKS PASSED (17/17 articles, 24/24 WebP images, 17/17 meta, PHP, ZIPs, security)")
+    total_articles = len(BEGINNER_HTML) + len(WORKBENCH_SLUGS) + len(LORE_SLUGS)
+    print(
+        f"ALL VERIFY CHECKS PASSED ({total_articles}/{total_articles} articles, "
+        f"{img_count}/{img_count} WebP images, {len(META_IDS)}/{len(META_IDS)} live meta, "
+        f"Wave 6 GW-IP-free, PHP, ZIPs, security)"
+    )
     for k, v in sorted(word_counts.items()):
         print(f"  {k}: {v} words")
     return 0
@@ -448,3 +548,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
