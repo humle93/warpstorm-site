@@ -12,7 +12,7 @@ At levere praktiske, IP-sikre Warhammer 40K-begynderguides, generiske hobbyvejle
 
 - **Målgruppe:** Engelsksprogede begyndere og miniaturemalere i tabletop-hobby og originalt dark sci-fi-univers.
 - **Autoritativ indtægtsmodel (29/11-beslutning i `docs/ROADMAP.md` pr. 10/12):**
-  - **AdSense-only på ikke-40K-indhold:** `warpstorm-adsense` v1.4.0 (`ca-pub-8388762344150338`) indlæser **kun** annoncer på ikke-40K-artikler (Workbench + original Lore) efter gyldigt GDPR cookie-samtykke (`warpstorm_adsense_consent_ready`). Alle 40K-begynderguider udelukkes automatisk af `warpstorm_adsense_is_excluded()` og kører som organisk indgangstrafik.
+  - **AdSense-only på ikke-40K-indhold:** `warpstorm-adsense` v1.4.0 (`ca-pub-3051998776166018`) indlæser **kun** annoncer på ikke-40K-artikler (Workbench + original Lore) efter gyldigt GDPR cookie-samtykke (`warpstorm_adsense_consent_ready`). Alle 40K-begynderguider udelukkes automatisk af `warpstorm_adsense_is_excluded()` og kører som organisk indgangstrafik.
   - **Senere egne produkter:** Originale PDF-malerguider og farveskemaer (Gumroad/Payhip) samt print-on-demand til Warpstorms tre egne fraktioner (*Industrial Zealots*, *Void Nomads*, *Corrupt Cults*) — uden GW-navne eller -ikonografi.
   - **Fravalgt:** Affiliate-konti, `/go/`-redirects, `docs/affiliate-links.csv`-flow og WooCommerce er bevidst fravalgt.
 - **Succeskriterium:** Valideret GDPR-kompatibel AdSense-drift (`warpstorm-adsense` v1.4.0 + CMP) på ikke-40K-sider, nul GW IP-brud og voksende organisk trafik fra 100 % IP-sikre guides og original lore.

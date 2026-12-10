@@ -15,7 +15,7 @@ covered_files:
   - html-v2/wet-palette-diy.html
   - tools/preflight_wave5.py
   - tools/verify.py
-covered_digest: "v4:sha256:a02f653095524c7434a3219052c315f68248524eb164db3a84d45ca7eb71f1a0"
+covered_digest: "v4:sha256:72b72a0b7287fdce2fcc97437e49e819b3332ac891f07c600af77a57fd61fea8"
 behavior_unverified: 0
 ---
 

@@ -60,8 +60,9 @@ Alle 19 HTML-filer (`html/*.html` + `html-v2/*.html`) er genereret via `deploy/t
    - **`_warpstorm_disable_ads = "1"`** sat eksplicit på alle 5 begynder-posts (`ID 19–23`).
    - **W3TC-cache flushet** og verificeret live (`HTTP 200`, `1` `<h1>`, `0` `/go/`, `0` affiliate-rester, `0` GW-produktnavne i udstyrstabeller) på alle 17 URL'er samt `/`, `/workbench/` og `/lore/`.
 2. **Resterende manuel ejer-handling i `wp-admin` (plugins):**
+   - Publisher-ID er bekræftet af ejeren som **`ca-pub-3051998776166018`** (`pub-3051998776166018`, matchende `Ads.txt Manager` og hidtidigt WPCode snippet `229`), og `adsense/warpstorm-adsense.zip` (`v1.4.0`, `1.599 B`) er genpakket og verificeret.
    - `adsense/warpstorm-adsense.zip` (`v1.4.0`) og `deploy/plugin/warpstorm-setup.zip` (`v2.1.0`) skal uploades/aktiveres manuelt under **Plugins → Tilføj nyt → Upload plugin**, fordi Novamira `2.0.2` på PHP `8.5.13` rammer `Unknown named parameter $group` i `novamira/confirmation-status` ved `attention: 9` plugin-installation (`03bedefc2abeea465ebddc2b5a9ade7a`).
-   - Bekræft samtidig om `pub-3051998776166018` (brugt af WPCode snippet `229` + `Ads.txt Manager`) eller `pub-8388762344150338` skal være det aktive publisher-ID, og **deaktivér WPCode snippet `229`**, så 40K-sider reelt holdes fri for AdSense.
+   - **Deaktivér derefter WPCode snippet `229`** og tøm W3TC-cachen, så 40K-sider (`ID 19–23`, `_warpstorm_disable_ads = "1"`) reelt holdes fri for AdSense.
 3. **Klar i repoet (ikke deployet til live endnu):**
    - **Bølge 6 Non-GW Guides (`wet-palette-diy` + `the-beacons`):** 100 % GW-IP-frie artikler + `1200×675` WebP-illustrationer verificeret af `tools/verify.py` (`19/19`).
    - **Sikkerhed & oprydning:** `.gitignore` inkl. `backups/`, `warpstorm/` og `sg-women*` fjernet, personlig e-mail erstattet med `contact@warpstorm.online`.

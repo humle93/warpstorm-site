@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Warpstorm AdSense (Juno)
- * Description: Injicerer Google AdSense verification-meta + GW-sikret head-script (ca-pub-8388762344150338) + serverer ads.txt på warpstorm.online.
+ * Description: Injicerer Google AdSense verification-meta + GW-sikret head-script (ca-pub-3051998776166018) + serverer ads.txt på warpstorm.online.
  * Version: 1.4.0
  * Author: Juno
  */
@@ -76,7 +76,7 @@ function warpstorm_adsense_is_excluded() {
 
 // Site-ownership verification (krævet for at tilføje sitet i AdSense)
 add_action( 'wp_head', function () {
-	echo '<meta name="google-adsense-account" content="ca-pub-8388762344150338">' . "\n";
+	echo '<meta name="google-adsense-account" content="ca-pub-3051998776166018">' . "\n";
 }, 1 );
 
 // AdSense loader-script (kun når siden ikke er ekskluderet af GW-IP eller consent-hook)
@@ -86,7 +86,7 @@ add_action( 'wp_head', function () {
 	}
 	do_action( 'warpstorm_adsense_loaded' );
 	?>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8388762344150338" crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3051998776166018" crossorigin="anonymous"></script>
 <?php
 }, 2 );
 
@@ -100,7 +100,7 @@ add_action( 'init', function () {
 	if ( '/ads.txt' === $path ) {
 		if ( ! file_exists( ABSPATH . 'ads.txt' ) ) {
 			header( 'Content-Type: text/plain; charset=utf-8' );
-			echo 'google.com, pub-8388762344150338, DIRECT, f08c47fec0942fa0' . "\n";
+			echo 'google.com, pub-3051998776166018, DIRECT, f08c47fec0942fa0' . "\n";
 			exit;
 		}
 	}

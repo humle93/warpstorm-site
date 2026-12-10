@@ -149,7 +149,7 @@ def check_zip_and_php(res: PreflightResult) -> None:
         expected_version="1.4.0",
         main_php="warpstorm-adsense.php",
         required_tokens=[
-            "ca-pub-8388762344150338",
+            "ca-pub-3051998776166018",
             "warpstorm_adsense_is_excluded",
             "warpstorm_adsense_consent_ready",
             "warpstorm_adsense_enabled",

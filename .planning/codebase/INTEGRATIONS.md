@@ -21,7 +21,7 @@ Verificeret via `rank-math/get-settings`:
 
 - **Google Analytics 4:** Kører live via både **Site Kit by Google** (`1.193.0`) og **Meow Analytics** (`1.3.2`).
 - **Google Tag Manager:** Container-ID `GTM-TJRRTLMH` er indbygget i `deploy/plugin/warpstorm-setup/warpstorm-setup.php` (`v2.1.0`, ikke uploadet på live).
-- **Google AdSense (`adsense/warpstorm-adsense/` v1.4.0):** Opgraderet i `dd653d7` med publisher-ID `ca-pub-8388762344150338`, GW-IP-ekskludering (`warpstorm_adsense_is_excluded()`), samtykke-hook (`warpstorm_adsense_consent_ready`) og saneret `/ads.txt`. På live er kun `Ads.txt Manager 1.4.7` aktiv endnu.
+- **Google AdSense (`adsense/warpstorm-adsense/` v1.4.0):** Opdateret 10/12 med ejer-bekræftet publisher-ID `ca-pub-3051998776166018` (`pub-3051998776166018`), GW-IP-ekskludering (`warpstorm_adsense_is_excluded()`), samtykke-hook (`warpstorm_adsense_consent_ready`), saneret `/ads.txt` og genpakket `adsense/warpstorm-adsense.zip`. På live er `Ads.txt Manager 1.4.7` og WPCode snippet `229` aktive indtil manuel upload af `warpstorm-adsense.zip` i `wp-admin`.
 - **GDPR / Cookie-samtykke:** **Ikke integreret på live.** Hverken Complianz, CookieYes eller Cookie Notice er installeret endnu, selvom GA4 er aktivt.
 
 ## 4. Affiliate-netværk vs. AdSense-only beslutning
