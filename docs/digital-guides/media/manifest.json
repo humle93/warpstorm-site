@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "how-to-base-miniatures",
+    "file": "docs/digital-guides/media/how-to-base-miniatures.webp",
+    "bytes": 98786,
+    "sha256": "88a2004727c29e333d6872ac35fc1cf92edb8247b3d420aa2773c20a8ea75297"
+  },
+  {
+    "slug": "how-to-strip-paint-from-miniatures",
+    "file": "docs/digital-guides/media/how-to-strip-paint-from-miniatures.webp",
+    "bytes": 87008,
+    "sha256": "fb2df114c4db9c5d1ff923b35b8526c2b7a75a744c30c18dd9fe8ea124d635ad"
+  },
+  {
+    "slug": "industrial-zealots-guide",
+    "file": "docs/digital-guides/media/industrial-zealots-guide.webp",
+    "bytes": 93150,
+    "sha256": "c3e5927304286aa56c6788d91ef943da5ceefd310033d387322d0270b8d5a0bf"
+  },
+  {
+    "slug": "void-nomads-guide",
+    "file": "docs/digital-guides/media/void-nomads-guide.webp",
+    "bytes": 83676,
+    "sha256": "4cf2d8c389176d9265e05ffa22d1965a771bb717472962d8d589b36d8f56714d"
+  },
+  {
+    "slug": "corrupt-cults-guide",
+    "file": "docs/digital-guides/media/corrupt-cults-guide.webp",
+    "bytes": 82254,
+    "sha256": "d311995a92ba0e800e44317952cd369319a9a6b666ad3ac4643b8c5bb3721778"
+  }
+]
