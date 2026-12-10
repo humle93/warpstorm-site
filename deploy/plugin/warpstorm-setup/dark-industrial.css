@@ -1,225 +1,265 @@
 /* =================================================================
-
    WARPSTORM.ONLINE - DARK INDUSTRIAL & COSMIC RIFT THEME
-
+   Accessible, mobile-first typography and scoped WordPress block styling
    ================================================================ */
 
 :root {
-
   --ws-bg: #0b0710;
-
   --ws-bg-card: #15101f;
-
   --ws-panel: #1e172d;
-
   --ws-border: #3d2c52;
-
   --ws-primary: #8a3ffc;
-
   --ws-primary-hover: #9d5cfc;
-
   --ws-glow-teal: #00f0ff;
-
   --ws-glow-purple: #b14aee;
-
   --ws-text: #e2d9ec;
-
   --ws-text-muted: #a69bb8;
-
   --ws-accent-copper: #c46d3e;
-
   --ws-shadow: rgba(0, 0, 0, 0.75);
-
 }
 
 /* Sidedesign & Kosmisk Baggrund */
-
 body {
-
-  background: 
-
+  background:
     radial-gradient(circle at 15% 10%, rgba(137, 63, 252, 0.12), transparent 35%),
-
     radial-gradient(circle at 85% 85%, rgba(0, 240, 255, 0.08), transparent 40%),
-
     var(--ws-bg);
-
   color: var(--ws-text);
-
-  font-family: "Courier New", Courier, monospace, sans-serif;
-
-  letter-spacing: 0.02em;
-
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: 0.01em;
+  line-height: 1.65;
 }
 
-/* Header & Navigation */
+code,
+pre,
+kbd,
+samp {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
 
-.site-header, header, .wp-block-template-part {
-
+/* Header & Navigation (beskyttet mod globale boks-overrides) */
+.site-header,
+header.wp-block-template-part {
   background: linear-gradient(180deg, #140d1f, #08050c);
-
   border-bottom: 2px solid var(--ws-border);
-
   box-shadow: 0 4px 25px var(--ws-shadow);
+}
 
+header .wp-block-group,
+.site-header .wp-block-group,
+nav .wp-block-group,
+.wp-block-navigation .wp-block-group {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.wp-block-navigation__responsive-container-open,
+.wp-block-navigation__responsive-container-close {
+  background: transparent;
+  border: 1px solid var(--ws-border);
+  color: var(--ws-text);
+  box-shadow: none;
+  padding: 0.45rem;
 }
 
 /* Typografi & Overskrifter */
-
-.site-title, .wp-block-site-title, h1, h2, h3, h4, h5, h6 {
-
+.site-title,
+.wp-block-site-title,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: #f3eff8;
-
-  font-family: "Courier New", Courier, monospace, sans-serif;
-
-  letter-spacing: 0.05em;
-
-  text-transform: uppercase;
-
-  text-shadow: 0 0 10px rgba(137, 63, 252, 0.3);
-
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 10px rgba(137, 63, 252, 0.25);
 }
 
-h1, h2 {
-
+h1,
+h2 {
   border-bottom: 1px solid var(--ws-border);
-
   padding-bottom: 0.3em;
-
 }
 
 /* Brødtekst & Lister */
-
-p, li {
-
+p,
+li {
   color: var(--ws-text);
-
-  line-height: 1.8;
-
+  line-height: 1.7;
 }
 
-/* Links */
-
+/* Links: synlig understregning i brødtekst, ren stil i nav og knapper */
 a {
-
   color: var(--ws-glow-teal);
-
-  text-decoration: none;
-
+  text-decoration: underline;
+  text-underline-offset: 2px;
   transition: color 0.2s ease;
-
 }
 
 a:hover {
-
   color: var(--ws-primary-hover);
-
   text-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
-
 }
 
-/* Indholdskort, Artikler & Produkter */
+header a,
+nav a,
+.wp-block-navigation a,
+.wp-block-navigation-item__content,
+.site-title a,
+.wp-block-site-title a,
+.wp-block-button__link,
+.grim-btn,
+.woocommerce a.button {
+  text-decoration: none;
+}
 
-.wp-block-group, .wp-block-column, .woocommerce ul.products li.product, .woocommerce div.product, article {
+/* Tilgængelig fokusmarkering */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ws-glow-teal);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(0, 240, 255, 0.2);
+}
 
+/* Indholdskort, Artikler & Produkter (indsnævret så temaets wrapper-grupper ikke rammes) */
+.entry-content > .wp-block-group.has-background,
+main .wp-block-group.ws-card,
+main article.post,
+main article.type-post,
+.woocommerce ul.products li.product,
+.woocommerce div.product {
   background: linear-gradient(145deg, rgba(29, 21, 41, 0.9), rgba(15, 11, 23, 0.95));
-
   border: 1px solid var(--ws-border);
-
-  border-radius: 2px;
-
+  border-radius: 4px;
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
-
   padding: 1.25rem;
-
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
-
 }
 
-.wp-block-group:hover, article:hover {
-
+.entry-content > .wp-block-group.has-background:hover,
+main .wp-block-group.ws-card:hover,
+main article.post:hover,
+main article.type-post:hover {
   border-color: var(--ws-primary);
-
   box-shadow: 0 0 15px rgba(137, 63, 252, 0.25);
-
 }
 
-/* Knapper & Call-to-Action */
+/* Responsive tabeller & billeder */
+.wp-block-table,
+.grim-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
 
-button, .wp-block-button__link, .woocommerce a.button, .woocommerce button.button, .woocommerce input.button {
+.wp-block-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--ws-bg-card);
+  font-size: 0.95rem;
+}
 
-  background: linear-gradient(180deg, #7c2dcc, #4a158a);
+.wp-block-table th,
+.wp-block-table td {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--ws-border);
+  text-align: left;
+}
 
-  border: 1px solid var(--ws-glow-purple);
-
-  border-radius: 2px;
-
-  box-shadow: 0 4px 0 #230947, 0 8px 20px rgba(0, 0, 0, 0.4);
-
-  color: #fff;
-
+.wp-block-table th {
+  background: var(--ws-panel);
+  color: #f3eff8;
   font-weight: 700;
-
-  letter-spacing: 0.08em;
-
-  padding: 0.85em 1.5em;
-
-  text-transform: uppercase;
-
-  transition: all 0.2s ease;
-
 }
 
-button:hover, .wp-block-button__link:hover, .woocommerce a.button:hover, .woocommerce button.button:hover {
+.wp-block-image img,
+.entry-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
 
-  background: linear-gradient(180deg, #9343e6, #5d1bb5);
-
-  border-color: var(--ws-glow-teal);
-
-  box-shadow: 0 0 12px rgba(0, 240, 255, 0.4), 0 4px 0 #230947;
-
+/* Knapper & Call-to-Action (beskytter Extendables mobilmenu) */
+.wp-block-button__link,
+.grim-btn,
+.wp-block-search__button,
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+main form button,
+.entry-content button:not([class*="wp-block-navigation"]) {
+  background: linear-gradient(180deg, #7c2dcc, #4a158a);
+  border: 1px solid var(--ws-glow-purple);
+  border-radius: 4px;
+  box-shadow: 0 4px 0 #230947, 0 8px 20px rgba(0, 0, 0, 0.4);
   color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.75em 1.35em;
+  text-transform: uppercase;
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
 
+.wp-block-button__link:hover,
+.grim-btn:hover,
+.wp-block-search__button:hover,
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+main form button:hover,
+.entry-content button:not([class*="wp-block-navigation"]):hover {
+  background: linear-gradient(180deg, #9343e6, #5d1bb5);
+  border-color: var(--ws-glow-teal);
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.4), 0 4px 0 #230947;
+  color: #fff;
 }
 
 /* Inputfelter & formularer */
-
-input, textarea, select {
-
+input,
+textarea,
+select {
   background: #0d0914;
-
   border: 1px solid var(--ws-border);
-
   color: var(--ws-text);
-
-  border-radius: 2px;
-
+  border-radius: 4px;
   padding: 0.75em;
-
 }
 
-input:focus, textarea:focus {
-
+input:focus,
+textarea:focus,
+select:focus {
   border-color: var(--ws-glow-teal);
-
   outline: none;
-
   box-shadow: 0 0 8px rgba(0, 240, 255, 0.3);
-
 }
 
 /* Footer */
-
-.site-footer, footer {
-
+.site-footer,
+footer.wp-block-template-part {
   background: #07040a;
-
   border-top: 2px solid var(--ws-border);
-
   color: var(--ws-text-muted);
-
   padding: 2rem 0;
-
   text-align: center;
+}
 
+/* Respektér brugerens præference for reduceret bevægelse */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
