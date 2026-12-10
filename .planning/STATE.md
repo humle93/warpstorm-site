@@ -86,3 +86,10 @@ Last session: 2026-12-10 12:16
 Stopped at: Phase 3 Plan 03-01 paused at Novamira > AI Activity (`request_id: 03bedefc2abeea465ebddc2b5a9ade7a`); backup i `backups/live-20261210/` (21 filer) klar.
 Resume file: .planning/phases/03-wave5-surgical-deploy/03-01-SUMMARY.md
 
+
+## Checkpoint 2026-12-10 (autonom kørsel)
+
+- `python3 tools/verify.py` grønt i repoet (19/19 artikler).
+- Gennemgået åbne punkter: Phase 3 (aktivering af plugin-zips, WebP/HTML/meta-deploy) kræver ejer-klik i `Novamira > AI Activity` og er live-ændringer → **blokeret, ejerhandling**.
+- Phase 4: CMP-valg er ejerens; kontaktside-payload (`payloads-final/page-5-contact.form`) findes allerede med `contact@warpstorm.online` men er ikke deployet. Phase 5 (`ID 215–217`) findes kun live, ikke i repoet → kræver read-only hentning + ejer-godkendt rettelse.
+- Ingen repo-uafhængige punkter tilbage uden live-adgang/godkendelse. Næste: ejer godkender AI Activity-anmodningen → fortsæt 03-01/03-02.
