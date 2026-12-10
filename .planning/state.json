@@ -16,28 +16,28 @@
     {
       "number": "3",
       "name": "Bølge 5 Kirurgisk Deploy [owner]",
-      "status": "in_progress"
+      "status": "human_needed"
     },
     {
       "number": "4",
       "name": "GDPR Cookie-samtykke og Kontaktside",
-      "status": "pending"
+      "status": "planned"
     },
     {
       "number": "5",
       "name": "Live-synkronisering og IP-sikring af nyere indhold",
-      "status": "pending"
+      "status": "planned"
     },
     {
       "number": "6",
       "name": "Menneskeskabt guide og Egne Digitale Produkter",
-      "status": "pending"
+      "status": "planned"
     }
   ],
   "next": {
     "command": "Manual wp-admin -> Plugins -> Upload Plugin: adsense/warpstorm-adsense.zip (v1.4.0) + deploy/plugin/warpstorm-setup.zip (v2.1.0), then deactivate WPCode snippet 229",
-    "label": "Owner uploads warpstorm-adsense v1.4.0 and warpstorm-setup v2.1.0 in wp-admin after confirming pub-3051998776166018 vs pub-8388762344150338 (Plan 03-02)",
-    "reason": "Plan 03-01 (24 WebP images + 17 Wave 5 posts + Rank Math + _warpstorm_disable_ads=1) is live and verified; Novamira 2.0.2 PHP 8.5 $group bug requires manual wp-admin zip upload"
+    "label": "Owner uploads warpstorm-adsense v1.4.0 and warpstorm-setup v2.1.0 in wp-admin after confirming pub-3051998776166018 vs pub-8388762344150338 (Plan 03-02; Phases 4-6 planned)",
+    "reason": "Plan 03-01 (24 WebP images + 17 Wave 5 posts + Rank Math + _warpstorm_disable_ads=1) is live and verified (03-VERIFICATION.md = human_needed); Novamira 2.0.2 PHP 8.5 $group bug requires manual wp-admin zip upload before Phase 4"
   },
-  "updated_at": "2026-12-10T15:07:00.000Z"
+  "updated_at": "2026-12-10T16:18:00.000Z"
 }

@@ -67,49 +67,46 @@ Plans:
   1. En valgt CMP (cookie-samtykke-banner) styrer både `warpstorm_adsense_consent_ready` i `warpstorm-adsense.php` v1.4.0 og GA4 (`Site Kit` / `Meow Analytics` / GTM).
   2. `/contact/` (`ID 13`) tilbyder en fungerende kontaktformular eller offentlig funktionsmail (`contact@warpstorm.online`) i tråd med `/privacy-policy/` (`ID 15`).
   3. Gutenberg-navigation i Extendable, `Workbench Hub` (`ID 78`), `/latest/` (`ID 17`) vs. `/start-here/` (`ID 212`) og deaktivering af `Novamira` når ubrugt er afklaret og udført.
-**Plans**: 2 plans
+**Plans**: 1 plan
 
 Plans:
-- [ ] 04-01: Valg, installation og CMP-kobling på `warpstorm_adsense_consent_ready` + GA4
-- [ ] 04-02: Opsætning af offentlig kontaktformular/-adresse på `/contact/` og Site Editor-/wp-admin-oprydning
+- [ ] 04-01: Valg/aktivering af GDPR CMP på `warpstorm_adsense_consent_ready` + GA4, offentlig kontaktvej på `/contact/` (`ID 13`) og Site Editor-/wp-admin-oprydning (`ID 17` vs `ID 212`, `ID 78`, `Novamira`-hygiejne)
 
 ### Phase 5: Live-synkronisering og IP-sikring af nyere indhold (`ID 215–217`, `231–257`)
-**Goal**: Synkronisere eventuelle live-forskelle på begynder-posts (`ID 19–23`), IP-sikre og rense de 3 udokumenterede live-posts fra 28/11 (`ID 215–217`) samt auditere de 17 tynde live-kladder (`ID 231–257`, inkl. `ID 233` og `ID 235`).
+**Goal**: Synkronisere eventuelle live-forskelle på begynder-posts (`ID 19–23`), IP-sikre og rense de 3 udokumenterede live-posts fra 28/11 (`ID 215–217`) samt auditere de 17 tynde live-kladder (`ID 231–257`) og publicere de 2 færdige Bølge 6 non-GW-artikler (`ID 233` `wet-palette-diy` og `ID 235` `the-beacons`).
 **Depends on**: Phase 3
 **Requirements**: [SYNC-01, SYNC-02]
 **Success Criteria** (hvad der skal være SANDT):
-  1. `ID 215–217` er renset for tomme affiliate-disclosures, udstyret med tydelig GW non-affiliation disclaimer og synkroniseret til repoets sandhedskilder.
+  1. `ID 215–217` er renset for tomme affiliate-disclosures, udstyret med tydelig GW non-affiliation disclaimer og synkroniseret til repoets sandhedskilder + `tools/verify.py`.
   2. Begynder-posts (`ID 19–23`) har verificeret `_warpstorm_disable_ads`/kategori-ekskludering på live og 100 % paritet med `articles/` + `html/`.
-  3. Alle 17 live-kladder (`ID 231–257`) er kategoriseret efter menneskelig forfatning vs. Bølge 6-klar (`ID 233`, `ID 235`), uden utilsigtet publicering.
-**Plans**: 2 plans
+  3. Alle 17 live-kladder (`ID 231–257`) er kategoriseret efter menneskelig forfatning vs. non-GW, og Bølge 6 non-GW `ID 233` (`wet-palette-diy`) samt `ID 235` (`the-beacons`) er publiceret live efter ejer-godkendelse uden utilsigtet publicering af 40K-kladder.
+**Plans**: 1 plan
 
 Plans:
-- [ ] 05-01: Synkronisering af `ID 19–23` og IP-rensning/repo-import af `ID 215–217`
-- [ ] 05-02: Revision og kladdekontrol for `ID 231–257` (kobling af Bølge 6-kladder `233`/`235` efter ejer-godkendelse)
+- [ ] 05-01: Verificér `ID 19–23` live-paritet, IP-sikr/importér `ID 215–217`, auditér alle 17 kladder (`ID 231–257`) og publicér Bølge 6 non-GW `ID 233` (`wet-palette-diy`) + `ID 235` (`the-beacons`) efter ejer-godkendelse
 
 ### Phase 6: Menneskeskabt guide (*How to Paint Your First Miniature*) og Egne Digitale Produkter
-**Goal**: Publicere Hennings menneskeskabte begynderguide (*How to Paint Your First Miniature*, baseret på `ID 231`) og forberede egne digitale produkter (PDF-malerguider/POD) til det originale Warpstorm-univers.
+**Goal**: Publicere Hennings menneskeskabte begynderguide (*How to Paint Your First Miniature*, baseret på `ID 231`) og forberede egne digitale produkter (PDF-malerguider/POD via Gumroad/Payhip) til det originale Warpstorm-univers.
 **Depends on**: Phase 5
 **Requirements**: [CONT-01, CONT-02]
 **Success Criteria** (hvad der skal være SANDT):
-  1. *How to Paint Your First Miniature* er skrevet/redigeret menneskeligt af Henning, publiceret med SEO-metadata, intern linkstruktur og aktiv AdSense-ekskludering.
-  2. Koncept og produktkatalog for egne PDF-malerguider/farveskemaer (Gumroad/Payhip) samt print-on-demand til *Industrial Zealots*, *Void Nomads* og *Corrupt Cults* er klarlagt uden GW-IP og uden WooCommerce.
-**Plans**: 2 plans
+  1. *How to Paint Your First Miniature* (`ID 231`) er skrevet/redigeret menneskeligt af Henning, publiceret med SEO-metadata, intern linkstruktur og aktiv AdSense-ekskludering (`_warpstorm_disable_ads = "1"`).
+  2. Koncept og produktkatalog (`docs/digital-products-catalog.md`) for egne PDF-malerguider/farveskemaer (Gumroad/Payhip) samt print-on-demand til *Industrial Zealots*, *Void Nomads* og *Corrupt Cults* er klarlagt uden GW-IP og uden WooCommerce.
+**Plans**: 1 plan
 
 Plans:
-- [ ] 06-01: Hennings menneskeskabte forfatning og udgivelse af *How to Paint Your First Miniature* (`ID 231`)
-- [ ] 06-02: Forberedelse af originale Warpstorm PDF-malerguider og POD-produkter (Gumroad/Payhip)
+- [ ] 06-01: Hennings menneskeskabte forfatning/udgivelse af *How to Paint Your First Miniature* (`ID 231`) samt 100 % GW-IP-frit produktkatalog til PDF/POD via Gumroad/Payhip
 
 ## Progress
 
 **Eksekveringsrækkefølge:**
-Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 Plan `03-01` er gennemført live 10/12; Plan `03-02` afventer ejerens manuelle plugin-upload i `wp-admin`).
+Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 Plan `03-01` er gennemført live 10/12; Plan `03-02` afventer ejerens manuelle plugin-upload i `wp-admin`; Phase 4–6 er fuldt planlagt uden live-mutationer).
 
 | Phase | Plans Complete | Status | Completed |
 |---|---|---|---|
 | 1. Live Baseline og Begynder-post Drift-audit | 1/1 | Complete | 2026-12-10 |
 | 2. Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight | 1/1 | Complete | 2026-12-10 |
-| 3. Bølge 5 Kirurgisk Deploy [owner] | 1/2 | In progress (`03-01` live 10/12; `03-02` awaiting wp-admin plugin upload) | - |
-| 4. GDPR Cookie-samtykke og Kontaktside | 0/2 | Not started | - |
-| 5. Live-synkronisering og IP-sikring af nyere indhold | 0/2 | Not started | - |
-| 6. Menneskeskabt guide og Egne Digitale Produkter | 0/2 | Not started | - |
+| 3. Bølge 5 Kirurgisk Deploy [owner] | 1/2 | In progress (`human_needed`: `03-01` live 10/12; `03-02` awaiting wp-admin plugin upload) | - |
+| 4. GDPR Cookie-samtykke og Kontaktside | 0/1 | Planned (`04-01-PLAN.md`) | - |
+| 5. Live-synkronisering og IP-sikring af nyere indhold | 0/1 | Planned (`05-01-PLAN.md`) | - |
+| 6. Menneskeskabt guide og Egne Digitale Produkter | 0/1 | Planned (`06-01-PLAN.md`) | - |
