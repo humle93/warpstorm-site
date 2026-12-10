@@ -35,9 +35,9 @@
     }
   ],
   "next": {
-    "command": "novamira --site warpstorm.online run novamira/confirmation-status --input '{\"request_id\":\"03bedefc2abeea465ebddc2b5a9ade7a\"}'",
-    "label": "Owner approves request 03bedefc2abeea465ebddc2b5a9ade7a in Novamira > AI Activity, then resume Phase 3",
-    "reason": "Phase 3 (03-01) paused at Novamira AI Approvals pending_confirmation after verified JSON backup"
+    "command": "Manual wp-admin -> Plugins -> Upload Plugin: adsense/warpstorm-adsense.zip (v1.4.0) + deploy/plugin/warpstorm-setup.zip (v2.1.0), then deactivate WPCode snippet 229",
+    "label": "Owner uploads warpstorm-adsense v1.4.0 and warpstorm-setup v2.1.0 in wp-admin after confirming pub-3051998776166018 vs pub-8388762344150338 (Plan 03-02)",
+    "reason": "Plan 03-01 (24 WebP images + 17 Wave 5 posts + Rank Math + _warpstorm_disable_ads=1) is live and verified; Novamira 2.0.2 PHP 8.5 $group bug requires manual wp-admin zip upload"
   },
-  "updated_at": "2026-12-10T12:16:00.000Z"
+  "updated_at": "2026-12-10T15:07:00.000Z"
 }

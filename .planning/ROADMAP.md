@@ -56,8 +56,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: Ejer-godkendt upload/aktivering af `warpstorm-adsense.zip` v1.4.0, `warpstorm-setup.zip` v2.1.0 og WebP-medier
-- [ ] 03-02: Kirurgisk deploy af `html/`, `html-v2/`, `meta-updates/` og `page-5`/`page-6` via canary (`ID 46`), W3TC cache purge og live verifikation
+- [x] 03-01: Fuld live JSON-backup, upload af 24 WebP-medier (`ID 265–288`), canary (`ID 46`) + øvrige 16 posts (`html/`, `html-v2/`, `meta-updates/`, `_warpstorm_disable_ads = "1"`), W3TC-purge og live HTTP/JSON-LD-verifikation (udført 10/12)
+- [ ] 03-02: Manuel `wp-admin` upload/aktivering af `warpstorm-adsense.zip` (`v1.4.0`) + `warpstorm-setup.zip` (`v2.1.0`), publisher-ID-afstemning (`..6018` vs `..0338`) og deaktivering af WPCode snippet `229`
 
 ### Phase 4: GDPR Cookie-samtykke (CMP-hook) og Kontaktside
 **Goal**: Bringe `https://warpstorm.online` i overensstemmelse med EU/dansk GDPR for både Google AdSense (`warpstorm_adsense_consent_ready`) og GA4, etablere en reel kontaktvej på `/contact/` og rydde op i mindre wp-admin/Site Editor-detaljer.
@@ -103,13 +103,13 @@ Plans:
 ## Progress
 
 **Eksekveringsrækkefølge:**
-Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 afventer ejerens godkendelse af live WordPress-deploy efter `deploy/RUNBOOK.md`).
+Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 Plan `03-01` er gennemført live 10/12; Plan `03-02` afventer ejerens manuelle plugin-upload i `wp-admin`).
 
 | Phase | Plans Complete | Status | Completed |
 |---|---|---|---|
 | 1. Live Baseline og Begynder-post Drift-audit | 1/1 | Complete | 2026-12-10 |
 | 2. Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight | 1/1 | Complete | 2026-12-10 |
-| 3. Bølge 5 Kirurgisk Deploy [owner] | 0/2 | Awaiting approval (`03bedefc2abeea465ebddc2b5a9ade7a`) | - |
+| 3. Bølge 5 Kirurgisk Deploy [owner] | 1/2 | In progress (`03-01` live 10/12; `03-02` awaiting wp-admin plugin upload) | - |
 | 4. GDPR Cookie-samtykke og Kontaktside | 0/2 | Not started | - |
 | 5. Live-synkronisering og IP-sikring af nyere indhold | 0/2 | Not started | - |
 | 6. Menneskeskabt guide og Egne Digitale Produkter | 0/2 | Not started | - |
