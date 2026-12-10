@@ -109,7 +109,7 @@ Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 afvent
 |---|---|---|---|
 | 1. Live Baseline og Begynder-post Drift-audit | 1/1 | Complete | 2026-12-10 |
 | 2. Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight | 1/1 | Complete    | 2026-12-10 |
-| 3. Bølge 5 Kirurgisk Deploy [owner] | 0/2 | Not started | - |
+| 3. Bølge 5 Kirurgisk Deploy [owner] | 0/2 | Awaiting approval (`03bedefc2abeea465ebddc2b5a9ade7a`) | - |
 | 4. GDPR Cookie-samtykke og Kontaktside | 0/2 | Not started | - |
 | 5. Live-synkronisering og IP-sikring af nyere indhold | 0/2 | Not started | - |
 | 6. Menneskeskabt guide og Egne Digitale Produkter | 0/2 | Not started | - |

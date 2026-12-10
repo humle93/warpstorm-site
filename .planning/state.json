@@ -16,7 +16,7 @@
     {
       "number": "3",
       "name": "Bølge 5 Kirurgisk Deploy [owner]",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "number": "4",
@@ -35,9 +35,9 @@
     }
   ],
   "next": {
-    "command": "/gsd-progress --next",
-    "label": "Advance to the next step (plan phase 03)",
-    "reason": "Phase 3 of 6 — needs a plan"
+    "command": "novamira --site warpstorm.online run novamira/confirmation-status --input '{\"request_id\":\"03bedefc2abeea465ebddc2b5a9ade7a\"}'",
+    "label": "Owner approves request 03bedefc2abeea465ebddc2b5a9ade7a in Novamira > AI Activity, then resume Phase 3",
+    "reason": "Phase 3 (03-01) paused at Novamira AI Approvals pending_confirmation after verified JSON backup"
   },
-  "updated_at": "2026-12-10T11:26:40.195Z"
+  "updated_at": "2026-12-10T12:16:00.000Z"
 }
