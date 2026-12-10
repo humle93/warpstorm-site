@@ -2,9 +2,9 @@
 
 **Short answer:** Necrons are the best beginner army if you want anything other than Space Marines: simple rules, incredibly durable models and a paint scheme that looks finished after a basecoat, a wash and some glowing green. Start with the Necrons half of a starter set or a Combat Patrol box and you're playing legal 500-point games within two weekends.
 
-> *Disclosure: Grimdark Builds is an unofficial fan site. Some links on this page are affiliate links — if you buy through them, we may earn a small commission at no extra cost to you. We are not affiliated with or endorsed by Games Workshop.*
+> *Editorial Note: Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. We are not affiliated with, endorsed by, or sponsored by Games Workshop.*
 
-![Necrons beginner army guide — silver legion with glowing green accents](IMAGE-11-necrons-guide.jpg)
+![Necrons beginner army guide — silver legion with glowing green accents](IMAGE-11-necrons-guide.webp)
 
 ## Why Necrons Are a Perfect First Army
 
@@ -29,7 +29,7 @@ Necrons are ancient, undying robot legions — and mechanically, they're built f
 
 **Expansion path:** add a Monolith or a C'tan Shard as your 2,000-point centrepiece. One big model per purchase — paint it before the next.
 
-![Necrons first 1,000 points — Warriors, Overlord and Destroyers](IMAGE-12-necrons-list.jpg)
+![Necrons first 1,000 points — Warriors, Overlord and Destroyers](IMAGE-12-necrons-list.webp)
 
 ## Paint Scheme: The Weekend Army
 
@@ -40,7 +40,7 @@ The famous "one weekend" Necron recipe:
 3. **Wash** with black shade — the wash does the entire "depth" job
 4. **Glow accents:** drybrush the weapon coils and eyes in green, add a second lighter pass on the brightest spots
 
-Fifteen models in two evenings, and they look like a proper undying legion. Black-and-green variants, brass trims and rusty "tomb world" versions all come later — the base scheme is genuinely this easy.
+Fifteen models in two evenings, and they look like a proper undying legion. Black-and-green variants, brass trims and rusty "tomb world" versions all come later — the base scheme is genuinely this easy. Finish each base in dark charcoal ash with a clean black rim so the bright silver and emerald glow pop cleanly, and read our [glowing plasma effects guide](/glowing-plasma-effects/) whenever you want to push weapon cores from simple drybrushing to crisp gradients.
 
 ## Playing Your First Games
 
@@ -79,10 +79,10 @@ One Warrior box and one fast or melee box gets you to 1,000 points. Add your fir
 - 👉 **[How to Start Warhammer 40K: Beginner's Roadmap](/how-to-start-warhammer-40k/)**
 - 👉 **[Best Warhammer 40K Starter Set in 2026 (Compared)](/best-warhammer-40k-starter-set/)**
 - 👉 **[Space Marines Beginner Army Guide](/space-marines-beginner-army-guide/)** — the alternative
-- 👉 **[How to Paint Your First Miniature: Step-by-Step](/how-to-paint-first-miniature/)**
+- 👉 **[Best Hobby Tools for Miniature Painting](/best-hobby-tools/)**
 
 > **The tomb worlds are waking. Your legion is one silver basecoat away from the table.** **[Compare the starter sets with Necrons →](/best-warhammer-40k-starter-set/)**
 
 ---
 
-*Grimdark Builds is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*
+*Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*

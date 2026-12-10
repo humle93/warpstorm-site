@@ -2,9 +2,9 @@
 
 **Short answer:** If you want the easiest start in Warhammer 40,000, pick **Space Marines** — they're forgiving, well-documented, and every starter box is built around them. Want something cooler and just as easy? **Necrons** are the best second choice: simple rules, tough models, and a striking look that paints up fast. Both armies let you learn the game without punishing mistakes.
 
-> *Disclosure: Grimdark Builds is an unofficial fan site. Some links on this page are affiliate links — if you buy through them, we may earn a small commission at no extra cost to you. We are not affiliated with or endorsed by Games Workshop.*
+> *Editorial Note: Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. We are not affiliated with, endorsed by, or sponsored by Games Workshop.*
 
-![Beginner Warhammer 40K army guide — Space Marines and Necrons starter models on a hobby desk](IMAGE-01-beginner-army-guide.jpg)
+![Beginner Warhammer 40K army guide — Space Marines and Necrons starter models on a hobby desk](IMAGE-01-beginner-army-guide.webp)
 
 ## Why Your First Army Matters More Than You Think
 
@@ -26,7 +26,7 @@ So "best" here means three things:
 | Tyranids | Medium | Medium-hard | $120–170 | Fast swarm, tricksy | Great models, harder list-building |
 | Astra Militarum | Hard | Medium | $150–250 | Gunline, tanks | Huge model count — not beginner-friendly |
 
-![Comparison of beginner-friendly Warhammer 40K armies](IMAGE-02-army-comparison.jpg)
+![Comparison of beginner-friendly Warhammer 40K armies](IMAGE-02-army-comparison.webp)
 
 ## Pick #1: Space Marines — The Safe, Smart Choice
 
@@ -46,7 +46,7 @@ Space Marines are the army Games Workshop builds everything around, and that's e
 3. Play small games (500 points) to learn movement, shooting and charge rules.
 4. Expand to 1,000 points with one box of Intercessors and one vehicle.
 
-![Space Marines beginner army — first 500 points painted simply](IMAGE-03-space-marines-500-points.jpg)
+![Space Marines beginner army — first 500 points painted simply](IMAGE-03-space-marines-500-points.webp)
 
 ## Pick #2: Necrons — The Cool Alternative
 
@@ -62,11 +62,11 @@ If "generic super soldiers" doesn't excite you, Necrons are the best beginner ar
 ### How to start Necrons
 
 1. Grab the Necrons half of a starter set (or a Necrons combat patrol box).
-2. Paint a test model first: spray, leadbelcher-style basecoat, green glow accents, black wash.
+2. Paint a test model first: spray, dark gunmetal silver basecoat, green glow accents, black wash.
 3. Play 500-point games — Necron durability hides beginner errors.
 4. Add a big centre-piece (a Monolith or C'tan) once you hit 1,000 points.
 
-![Necrons beginner army — silver and glowing green paint scheme](IMAGE-04-necrons-beginner.jpg)
+![Necrons beginner army — silver and glowing green paint scheme](IMAGE-04-necrons-beginner.webp)
 
 ## Which Should *You* Pick?
 
@@ -109,4 +109,4 @@ Yes — simple army rules, durable models, forgiving reanimation mechanics and o
 
 ---
 
-*Grimdark Builds is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*
+*Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*

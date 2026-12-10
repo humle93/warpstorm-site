@@ -2,9 +2,9 @@
 
 **Short answer:** Space Marines are the best first army in Warhammer 40K: tough, forgiving, cheap to start and supported by more tutorials than any other faction. Build your first 1,000 points around a solid core of Battleline Intercessors, one assault unit, one vehicle and a Captain. Everything in the starter boxes counts — nothing is wasted.
 
-> *Disclosure: Grimdark Builds is an unofficial fan site. Some links on this page are affiliate links — if you buy through them, we may earn a small commission at no extra cost to you. We are not affiliated with or endorsed by Games Workshop.*
+> *Editorial Note: Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. We are not affiliated with, endorsed by, or sponsored by Games Workshop.*
 
-![Space Marines beginner army guide — first 1,000 points on the table](IMAGE-09-space-marines-guide.jpg)
+![Space Marines beginner army guide — first 1,000 points on the table](IMAGE-09-space-marines-guide.webp)
 
 ## Why Space Marines Are the Beginner Army
 
@@ -30,7 +30,7 @@ A forgiving, no-tricks 1,000-point core that plays well while you learn:
 
 **Expansion path:** at 2,000 points add a vehicle block (Redemptor-style Dreadnought or Repulsor) and a second Battleline squad. Buy one box at a time and paint it before the next.
 
-![First 1,000 points of Space Marines — Intercessors, Captain and Eradicators](IMAGE-10-marines-list.jpg)
+![First 1,000 points of Space Marines — Intercessors, Captain and Eradicators](IMAGE-10-marines-list.webp)
 
 ## Paint Scheme: Simple and Sharp
 
@@ -41,7 +41,7 @@ The classic mistake is choosing a scheme with ten steps. Pick a **one-colour arm
 - **Drybrush or edge-highlight** with a lighter tone
 - **Details last:** gun metal, eye lenses (a dot of colour), gold on the shoulder trim
 
-Two evenings of painting gets ten models done. Save the freehand banners and glow effects for squad number three, not squad number one.
+Two evenings of painting gets ten models done. Save the freehand banners and glow effects for squad number three, not squad number one. Keep your acrylics smooth on a simple [wet palette and core hobby setup](/best-hobby-tools/), and finish every base with coarse sand, dark ash paint, and a clean black rim—cleanly finished bases make even simple three-colour Marines look unified on the tabletop.
 
 ## Playing Your First Games
 
@@ -80,10 +80,10 @@ Both are top beginner picks. Marines win on community support and starter-box av
 - 👉 **[How to Start Warhammer 40K: Beginner's Roadmap](/how-to-start-warhammer-40k/)**
 - 👉 **[Best Warhammer 40K Starter Set in 2026 (Compared)](/best-warhammer-40k-starter-set/)**
 - 👉 **[Necrons Beginner Army Guide](/necrons-beginner-army-guide/)** — the alternative
-- 👉 **[How to Paint Your First Miniature: Step-by-Step](/how-to-paint-first-miniature/)**
+- 👉 **[Best Hobby Tools for Miniature Painting](/best-hobby-tools/)**
 
 > **The Emperor protects — but painting protects your motivation.** Get ten Marines built and painted before buying anything else. **[Compare the starter sets with Marines →](/best-warhammer-40k-starter-set/)**
 
 ---
 
-*Grimdark Builds is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*
+*Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*

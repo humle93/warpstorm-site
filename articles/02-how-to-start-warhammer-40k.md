@@ -2,9 +2,9 @@
 
 **Short answer:** Start Warhammer 40K in four steps: buy a starter box (around $100–150), build and paint 10–15 models with a simple scheme, learn the core rules through 500-point games, then grow to a full 1,000-point army. Don't plan a 2,000-point list or buy a huge haul on day one — the hobby rewards small, finished steps.
 
-> *Disclosure: Grimdark Builds is an unofficial fan site. Some links on this page are affiliate links — if you buy through them, we may earn a small commission at no extra cost to you. We are not affiliated with or endorsed by Games Workshop.*
+> *Editorial Note: Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. We are not affiliated with, endorsed by, or sponsored by Games Workshop.*
 
-![Beginner's roadmap to starting Warhammer 40K — starter box, paints and first models](IMAGE-05-start-roadmap.jpg)
+![Beginner's roadmap to starting Warhammer 40K — starter box, paints and first models](IMAGE-05-start-roadmap.webp)
 
 ## Step 1: Buy a Starter Box (Not a Big Haul)
 
@@ -27,7 +27,7 @@ Assembly tips that save beginners hours of pain:
 - **One unit at a time.** Ten finished models beat fifty half-assembled ones rotting in a drawer.
 - **Keep the sprues.** They hold small parts (pouches, grenades, bases) you'll want later.
 
-![Assembling first Space Marines models from a starter box](IMAGE-06-first-assembly.jpg)
+![Assembling first Space Marines models from a starter box](IMAGE-06-first-assembly.webp)
 
 ## Step 3: Paint Them "Table-Ready" (Not Perfect)
 
@@ -35,7 +35,7 @@ Beginner paint formula that always looks decent:
 
 1. **Spray undercoat** (black or grey primer)
 2. **Basecoat** one main colour (drybrush or two thin coats)
-3. **Wash** (a shade paint like Nuln Oil — this does 50% of the work for you)
+3. **Wash** (a dark acrylic shade or black wash — this does 50% of the work for you)
 4. **Highlight** edges lightly with a lighter colour
 
 Total time: 20–30 minutes per model. A full 500-point army takes a weekend or two of evenings. "Table-ready" — not competition-level — is the goal. Your models will look better than you expect from three feet away, which is exactly how anyone will see them across a table.
@@ -57,7 +57,7 @@ Once you've played a handful of small games:
 
 Budget reality: a complete 1,000-point army typically lands around **$250–400 all-in** (models, paint, tools), spread over 2–4 months. That's much cheaper than most hobbies — and cheaper than buying everything at once and quitting.
 
-![Growing a beginner Warhammer 40K army to 1,000 points](IMAGE-07-growing-army.jpg)
+![Growing a beginner Warhammer 40K army to 1,000 points](IMAGE-07-growing-army.webp)
 
 ## Common Beginner Mistakes to Avoid
 
@@ -106,4 +106,4 @@ Casual solo practice games work fine for learning rules, and kill-team-sized ski
 
 ---
 
-*Grimdark Builds is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*
+*Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*
