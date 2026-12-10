@@ -27,10 +27,10 @@ At levere praktiske, IP-sikre Warhammer 40K-begynderguides, generiske hobbyvejle
 - ✓ **Juridisk basis på plads**: `Terms & Conditions` (`ID 161`), omskrevet `Privacy Policy` (`ID 15`, live slug `/privacy-policy/`) og fjernet pladsholder-e-mail fra `Contact` (`ID 13`) — live-oprydning 16/11 og 28/11
 - ✓ **Bølge 5 sikkerheds-, indholds- og AdSense-forberedelse (`dd653d7`)**: `warpstorm/`-spejl (inkl. `.wp-auth*`) og `sg-women*` fjernet, personlig Hotmail renset, `tools/verify.py` + CI tilføjet, 24 WebP-billeder, `adsense` v1.4.0 (`warpstorm_adsense_is_excluded()` + consent-hook) / `warpstorm-setup` v2.1.0 bygget, 17 artikler renset for affiliate-rester og opdateret med JSON-LD — PR #4
 - ✓ **Read-only live-baseline og drift-audit gennemført** for alle 20 publicerede posts, 17 kladder, 10 sider, plugins og mediebibliotek — Fase 1
+- ✓ **Bølge 6 non-GW guides (`wet-palette-diy` + `the-beacons`) med WebP-medier og Bølge 5 Pre-Flight-værktøj (`tools/preflight_wave5.py`)** færdige lokalt og verificeret (`02-VERIFICATION.md`: passed) — Fase 2
 
 ### Active
 
-- [ ] Færdiggøre Bølge 6 non-GW guides (`wet-palette-diy` + `the-beacons`) lokalt med WebP-medier og bygge Bølge 5 Pre-Flight-værktøj (`tools/preflight_wave5.py`) (Phase 2)
 - [ ] Ejer-godkendt kirurgisk deploy af Bølge 5 på live (`adsense` v1.4.0, `warpstorm-setup` v2.1.0, WebP-billeder, opdaterede `html/`, `html-v2/`, `meta-updates/post-*.json` og `page-5`/`page-6`) efter `deploy/RUNBOOK.md` (Phase 3 `[owner]`)
 - [ ] Kobl GDPR cookie-samtykke-CMP på `warpstorm_adsense_consent_ready` og GA4 samt færdiggør offentlig kontaktmulighed på `/contact/` (Phase 4)
 - [ ] Auditere og IP-sikre nyere live-indhold (`ID 215–217` og `ID 231–257`), synkronisere `ID 19–23` samt gennemføre wp-admin oprydning (Phase 5)

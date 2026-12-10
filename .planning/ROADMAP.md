@@ -27,7 +27,7 @@ Denne roadmap tager `https://warpstorm.online` fra verificeret live-baseline og 
   1. Alle live posts (publicerede og kladder), sider, plugins, tema, kategorier og mediebibliotek er registreret read-only via Novamira uden eksponering af e-mails eller tokens.
   2. Drift mellem live og repo er dokumenteret for alle 5 begynder-posts (`ID 19–23`), de 8 Workbench-posts, de 4 Lore-posts samt nyere live-indhold (`ID 215–217` og 17 kladder).
   3. Live side-slugs for `/contact/` og `/privacy-policy/` er verificeret read-only.
-**Plans**: 1 plan
+**Plans**: 1/1 plans complete
 
 Plans:
 - [x] 01-01: Read-only live-baseline, drift-sammenligning (begynder/Workbench/Lore/sider) og preflight-tjek
@@ -108,7 +108,7 @@ Faser udføres i numerisk orden: 1 → 2 → 3 → 4 → 5 → 6 (Phase 3 afvent
 | Phase | Plans Complete | Status | Completed |
 |---|---|---|---|
 | 1. Live Baseline og Begynder-post Drift-audit | 1/1 | Complete | 2026-12-10 |
-| 2. Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight | 1/1 | Complete    | 2026-12-10 |
+| 2. Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight | 1/1 | Complete | 2026-12-10 |
 | 3. Bølge 5 Kirurgisk Deploy [owner] | 0/2 | Awaiting approval (`03bedefc2abeea465ebddc2b5a9ade7a`) | - |
 | 4. GDPR Cookie-samtykke og Kontaktside | 0/2 | Not started | - |
 | 5. Live-synkronisering og IP-sikring af nyere indhold | 0/2 | Not started | - |
