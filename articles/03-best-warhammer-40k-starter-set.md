@@ -2,9 +2,9 @@
 
 **Short answer:** The **Ultimate Starter Set** is the best Warhammer 40K starter box for most beginners — two push-fit armies, the full core rules, dice and a mission deck in one purchase. On a tighter budget, the smaller Introductory Set gets you painting and playing for less. Skip buying a codex and extra boxes until you've played your first games.
 
-> *Disclosure: Grimdark Builds is an unofficial fan site. Some links on this page are affiliate links — if you buy through them, we may earn a small commission at no extra cost to you. We are not affiliated with or endorsed by Games Workshop.*
+> *Editorial Note: Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. We are not affiliated with, endorsed by, or sponsored by Games Workshop.*
 
-![Comparison of Warhammer 40K starter sets for beginners](IMAGE-08-starter-sets.jpg)
+![Comparison of Warhammer 40K starter sets for beginners](IMAGE-08-starter-sets.webp)
 
 ## The Three Starter Boxes at a Glance
 
@@ -53,6 +53,8 @@ Beginners overspend on things that don't matter in month one:
 - **Terrain** — books, boxes and mugs make fine obstacles for your first games
 - **A second army** — the starter box already includes two sides
 
+Instead, spend that $30–40 on flush side cutters, a #11 hobby knife, plastic glue (for future kits), matte primer, and three to four acrylic paints—everything outlined in our [best hobby tools guide](/best-hobby-tools/). With one starter box and those basic tools, you have everything needed to assemble, basecoat, and play your first weekend games.
+
 ## FAQ — Warhammer 40K Starter Sets
 
 **What is the best Warhammer 40K starter set for beginners?**
@@ -84,4 +86,4 @@ Absolutely — every model in a starter box is a full legal unit you'll keep usi
 
 ---
 
-*Grimdark Builds is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*
+*Warpstorm is an unofficial fan site. Warhammer 40,000 is a trademark of Games Workshop. This site is not affiliated with or endorsed by Games Workshop.*

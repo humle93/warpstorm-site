@@ -1,63 +1,50 @@
 # Warpstorm — Roadmap
 
-Status pr. **16. november 2026**. Sitet er live på https://warpstorm.online: 17 posts, 9 sider, 12 billeder,
-engelsk, Extendable-tema. Al status her er målt live (Warp-MCP) eller i repoet — ikke gættet.
-Detaljer pr. post og fejl: [`articles/00-status.md`](../articles/00-status.md). Sådan går ændringer live:
-[`deploy/RUNBOOK.md`](../deploy/RUNBOOK.md).
+Status pr. **10. december 2026**. Sitet er live på https://warpstorm.online (17 posts, 9 sider, 12 mediefiler ved seneste live-måling 16/11 via Warp-MCP). Bølge 5 er netop afsluttet lokalt i repoet på branchen `feat/security-seo-guides-webp` og verificeret med `python3 tools/verify.py` — klar til næste kirurgiske deploy efter [`deploy/RUNBOOK.md`](../deploy/RUNBOOK.md).
+Detaljer pr. post og ordtal: [`articles/00-status.md`](../articles/00-status.md).
 
 ## Mål (endgoal)
 
-**Warpstorm skal være den mest brugbare begynder- og hobbyside for grimdark-miniaturer på engelsk, finansieret
-af affiliate på hobbyudstyr og egne digitale produkter til det originale Warpstorm-univers — uden at bygge
-forretningen på Games Workshops IP.**
+**Warpstorm skal være den mest brugbare begynder- og hobbyside for grimdark-miniaturer på engelsk, finansieret via GW-sikker Google AdSense på ikke-40K-indhold (Workbench + original Lore) samt egne digitale produkter til det originale Warpstorm-univers — uden at bygge kommerciel drift på Games Workshops IP.**
 
-Succeskriterium: **3 kvalificerede Amazon-salg inden for 180 dage efter release 1** (ellers lukker Amazon kontoen),
-derefter en stabil månedlig affiliate-indtægt, der kan følges pr. produkt i Redirection-loggen.
-
-Hvorfor den vej (research 16/11): GW's IP-politik siger, at indhold baseret på deres univers ikke må sælges eller
-tjenes penge på, og nævner annonceindtægt eksplicit. Hobbyudstyr (pensler, airbrush, værktøj, maling fra andre
-mærker) og vores egen lore er ikke GW-IP. Derfor: 40K-guides bringer trafik, udstyr og eget univers tjener pengene.
+Hvorfor den vej (opdateret efter 29/11-beslutningen): GW's IP-politik nævner annonceindtægt eksplicit på 40K-baseret materiale, og affiliate-konti blev fravalgt til fordel for ren AdSense-only drift. Derfor kører 40K-begynderguider **uden** annoncer (`warpstorm_adsense_is_excluded()` i `warpstorm-adsense` v1.4.0) som organisk indgangstrafik, mens hobbyteknik (airbrush, værktøj, rust, OSL, 3D-terræn) og Warpstorms originale sci-fi-univers bærer AdSense-indtægterne (efter cookie-samtykke).
 
 ## Færdigt
 
 | Dato | Hvad | Verifikation |
 |---|---|---|
-| 25/10 | Sitet bygget: 17 posts (5 begynder, 8 Workbench, 4 Lore), sider, kategorier, Rank Math, Site Kit (GA4) | `wp_get_posts` → 17 `publish` |
-| 16/11 | Projektstatus målt live, 12 fejl fundet og dokumenteret | `articles/00-status.md` |
-| 16/11 | Gear-tabeller med 34 produkter / 38 `/go/`-links til de 8 Workbench-guides (klar i repoet, **ikke live**) | `deploy/release1-gear-sections.json` |
-| 16/11 | Deploy-plan v2: drift-tjek, backup, redirects før indhold, canary, kirurgiske ændringer, rollback. v1 (`deploy.sh`) spærret | `bash deploy/deploy.sh` → exit 2 |
-| 16/11 | Live-rettelser: 11 døde shop-knapper, forkert link, billeder flyttet til eget mediebibliotek + udvalgte billeder, "Home", Terms & Conditions, privatlivspolitik, pladsholder-e-mail fjernet | `wp_verify_rendered_page` på `/`, `/best-hobby-tools/` (`#gear`), `/terms-conditions/` |
+| 25/10 | Sitet bygget live: 17 posts (5 begynder, 8 Workbench, 4 Lore), sider, kategorier, Rank Math, Site Kit (GA4) | `wp_get_posts` → 17 `publish` |
+| 16/11 | Projektstatus målt live og dokumenteret | `articles/00-status.md` (`f2d649e`) |
+| 16/11 | Deploy-plan v2 oprettet (`deploy/RUNBOOK.md`), v1 (`deploy.sh`) spærret; live-rettelser på `/`, `/terms-conditions/`, privatlivspolitik og mediefiler | `wp_verify_rendered_page` 16/11 |
+| 10/12 | **Bølge 5 — Sikkerhed & oprydning (repo):** `.gitignore` oprettet, dubletspejl `warpstorm/` (inkl. `.wp-auth*`) og `sg-women*` fjernet via `git rm`, personlig Hotmail-adresse erstattet med `contact@warpstorm.online` | `python3 tools/verify.py` |
+| 10/12 | **Bølge 5 — GW-sikker AdSense v1.4.0 & mobilvenlig CSS (`warpstorm-setup` v2.1.0):** saneret `REQUEST_URI`, `warpstorm_adsense_is_excluded()`, consent-hook, sans-serif læsbarhed, link-understregninger, `:focus-visible`, `reduced-motion`, mobilmenu-sikrede selektorer, matchende `.zip`-pakker | `php -l` (`0` fejl) + `python3 tools/verify.py` |
+| 10/12 | **Bølge 5 — Indhold, SEO, JSON-LD & 24 WebP-billeder (repo):** 17/17 artikler renset (AdSense-only, 0 `<h1>`, 0 døde links, GW-disclaimer, `Article`+`FAQPage`+`HowTo` JSON-LD), 17/17 `meta-updates/*.json` rettet, 24 WebP-billeder (`<= 97 KB`), CI workflow tilføjet | `python3 tools/verify.py` → `ALL VERIFY CHECKS PASSED` |
 
 ## Næste (anbefalet rækkefølge)
 
 | # | Opgave | Hvem | Status i dag | Hvorfor nu |
 |---|---|---|---|---|
-| 1 | **Affiliate-konti** (Amazon Associates, Wayland Games; Element Games via Awin valgfrit) og `affiliate_url` udfyldt i `docs/affiliate-links.csv` | Henning | Ingen konti; CSV har kun søge-URL'er med `YOUR-AMAZON-TAG` | Blokerer al indtægt |
-| 2 | **Release 1: gear-tabeller live** — Redirection-plugin, 34 redirects (307), 8 kirurgiske udskiftninger, verifikation | Claude | Release-fil klar; dry-run matchede id 44 og 51 | Første indtægt; ~20 min. når punkt 1 er gjort |
-| 3 | **Cookie-samtykke** til Google Analytics (EU/Danmark) | Henning vælger plugin, Claude sætter op | GA4 kører uden samtykke-banner | GDPR-krav, ikke en "senere"-ting |
-| 4 | **Kontakt**: offentlig e-mail eller formular | Henning | Siden har ingen kontaktmulighed | Privatlivspolitikken henviser til kontaktsiden |
-| 5 | **Småting i wp-admin**: privacy-slug → `privacy-policy`, menu i Site Editor, Novamira fra hvis ubrugt | Henning | Uændret | 10-15 min. i alt |
-| 6 | **Gear-tabeller i begynder-posts** (starter-udstyr: værktøj, maling, pensler — ingen GW-produktnavne) | Claude | Live er nyere end repoet; skal trækkes ned først | Begynder-posts er de mest søgte |
-| 7 | **"How to Paint Your First Miniature"** (første nye artikel) | Henning skriver, Claude redigerer/SEO | Mangler; to artikler linker til emnet | GW's politik: fan-indhold skal være menneskeskabt |
-| 8 | **Udvalgte billeder** til de 12 Workbench- og Lore-posts (egne fotos af eget arbejde er bedst) | Henning | Ingen billeder | Klikrate i Google og deling |
+| 1 | **Upload opdaterede plugin-zips på live** (`adsense/warpstorm-adsense.zip` v1.4.0 + `deploy/plugin/warpstorm-setup.zip` v2.1.0) | Henning / Royal MCP | Zips bygget og verificeret lokalt | Aktiverer GW-IP-ekskludering af AdSense og retter mobilmenu + læsbarhed |
+| 2 | **Upload 24 WebP-billeder & deploy opdateret indhold/meta kirurgisk** (`html/`, `html-v2/`, `meta-updates/post-*.json`, `page-5`/`page-6`) | Claude via Royal MCP + `RUNBOOK.md` | Klar i repoet | Retter afklippede Rank Math-titler, fjerner tomme affiliate-disclosures, tilføjer JSON-LD og billeder på Workbench/Lore |
+| 3 | **Cookie-samtykke (GDPR)** koblet på `warpstorm_adsense_consent_ready` og GA4 | Henning vælger CMP, Claude forbinder hook | Hook indbygget i `warpstorm-adsense.php` v1.4.0 | GDPR-krav for EU-besøgende før AdSense/GA4 kører |
+| 4 | **Småting i wp-admin:** privacy-slug → `privacy-policy`, menu i Site Editor, deaktiver Novamira når ubrugt | Henning | Uændret siden 16/11 | 10–15 min. oprydning i driftssikkerhed |
+| 5 | **Nye artikler (næste indholdsbølge):** "How to Paint Your First Miniature", "Wet Palette DIY", "The Beacons" | Henning + Claude | Planlagt | Udvider organisk søgetrafik og intern linkstyrke |
 
 ## Senere
 
-- **Digitale produkter til eget univers**: PDF-malerguider og farveskemaer til de tre fraktioner (Industrial Zealots, Void Nomads, Corrupt Cults) via Gumroad/Payhip. Kræver trafik først.
-- **De øvrige 16 artikler** fra planen (Workbench: Wet Palette DIY, Batch Painting, Basing, Contrast Paints, Photography; Warhammer: 500-Point Game, Glossary, Starter Paints, Combat Patrol; Lore: 7 stk.).
-- **Print-on-demand** med originale Warpstorm-motiver (35 Printify-designs findes i Drive) — kun uden GW-navne og -ikonografi.
-- **Command Center-projekt** for warpstorm.online (søgeord, AI-synlighed, crawl) — se Command Centers roadmap.
-- **Oprydning i repoet**: behold `articles-v2/` → `html-v2/` → `payloads-final/` + `deploy/`; slet `payloads/`, `payloads-ready/`, `deploy/payloads/`, `deploy/lib/payloads-json/` og spejlet `warpstorm/`.
-- **Annoncer**: kun hvis affiliate ikke bærer, og efter en vurdering af GW's IP-politik. AdSense-pluginnet i `adsense/` er ikke i brug.
+- **Digitale produkter til eget univers:** PDF-malerguider og farveskemaer til Industrial Zealots, Void Nomads og Corrupt Cults via Gumroad/Payhip.
+- **Print-on-demand** med originale Warpstorm-motiver (uden GW-navne og -ikonografi).
+- **Command Center-integration** for warpstorm.online (søgeord, AI-synlighed, løbende crawl).
+- **Oprydning i ældre payload-mapper:** Når de opdaterede `html/`, `html-v2/` og `meta-updates/` er verificeret live, kan forældede `payloads/` og `payloads-ready/` arkiveres/slettes.
 
 ## Bevidst fravalgt
 
+- Affiliate-konti og `/go/`-redirects (fravalgt til fordel for AdSense-only + egne digitale produkter, jf. 29/11-beslutning).
 - Salg af regler, hærlister eller STL-filer af GW-modeller (IP).
-- AI-genererede artikler og billeder til nyt fan-indhold (GW's politik kræver menneskeskabt indhold).
-- STL-Patreon med egne modeller: stort potentiale, men et job, ikke passiv indtægt.
+- AdSense-annoncer på 40K-begynderguider (udelukkes automatisk af `warpstorm_adsense_is_excluded()`).
 
 ## Sådan holder vi den ærlig
 
-1. Hvert punkt har en status, der kan tjekkes live eller i repoet.
-2. Et punkt flyttes til "Færdigt" med dato og verifikation, først når det er live og tjekket.
-3. Roadmap og `articles/00-status.md` opdateres i samme commit som ændringen.
+1. Hvert punkt har en status, der skelner mellem **klar/verificeret i repoet** og **verificeret live**.
+2. `python3 tools/verify.py` skal køre grønt før commit og i GitHub Actions CI.
+3. `docs/ROADMAP.md`, `README.md` og `articles/00-status.md` opdateres i samme commit som koden.

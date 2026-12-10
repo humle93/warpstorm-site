@@ -1,83 +1,107 @@
 # Object Source Lighting for Miniatures: Simple OSL Guide
 
-**Short answer:** OSL means painting light as if it comes from an object on the model: pick the light source, then tint every surface facing it with the light colour — strongest at the nearest point, fading with distance. Two glazes and one highlight colour are enough for a convincing effect. Reflection, not brightness, is the secret.
+**Short answer:** Object Source Lighting (OSL) creates the painted illusion that an object on your miniature—a torch, lantern, arcane portal, or energy blade—actively casts directional light onto nearby armour and terrain. Lock down light direction first, glaze transparent colour across only surfaces directly facing the emitter, fade intensity rapidly with distance, and keep the light source itself brighter than every surrounding reflection.
 
-*URL: /object-source-lighting/ · Primary keyword: object source lighting miniatures*
+> *Editorial Note: Warpstorm is an unofficial hobby and miniature painting resource. Warhammer 40,000 is a trademark of Games Workshop. We are not affiliated with, endorsed by, or sponsored by Games Workshop.*
 
-> *Disclosure: Some links on this page are affiliate links — if you buy through them, we may earn a small commission at no extra cost to you.*
+![Dark faceted monolith illuminated by contrasting amber and cyan directional light cones](featured/object-source-lighting.webp)
 
 ## What Is OSL — and Why It Elevates Your Models
 
-Object Source Lighting is the painted illusion that a model *emits* light: a torch, a plasma coil, a warp portal. Done well, OSL makes viewers see light instead of paint. It's the single highest-impact technique in the hobby — and it's less about skill than about discipline: consistent light direction, controlled intensity, restrained coverage.
+Standard miniature painting simulates overhead daylight or neutral studio lamps evenly from above. **Object Source Lighting (OSL)** introduces a dramatic secondary story: a glowing rune, roaring brazier, or pulsing portal beacon competing against darkness right on the figure itself.
 
-## Step 1: Determine Light Direction and Falloff
+Done with discipline, even a simple two-glaze OSL pass turns a standard tabletop miniature into an atmospheric scene. The secret is rarely complex brush control—it is almost entirely **physics discipline**: consistent straight-line shadows, steep distance falloff, and holding back from glowing too brightly everywhere.
 
-Fix three things before painting:
+## Step 1: Map Light Direction, Shadows, and Falloff
 
-1. **Where** the light source sits on the model
-2. **Which surfaces face it** — mentally trace a straight line from the source to every panel
-3. **How far** the light reaches — falloff is fast; light rarely travels more than 10–15 mm convincingly
+Before mixing a single drop of glaze, lock in three rules across the model:
 
-Mark the facing surfaces with a light pencil dot if you need to. OSL fails when light lands on surfaces that couldn't possibly see the source.
+1. **Pinpoint the emitter centre:** Decide whether the beam radiates from a small lantern flame, a wide flat portal surface, or a narrow cylindrical staff head.
+2. **Trace straight lines outward:** Imagine tiny laser beams shooting straight out from the light source in every direction. Any surface hit cleanly by a straight beam receives glow; anything blocked behind a shoulder pad, folded cloak, or weapon receiver sits in crisp cast shadow and receives **zero** glow colour.
+3. **Define a tight falloff radius:** On 28–32 mm miniatures, local light falls off fast—roughly **10–15 mm** maximum for torches and runes. Keeping the glow tight preserves dark contrast across the rest of the figure, making the lit zone appear dramatically brighter.
 
-## Step 2: Layering Transparent Glazes
+If you are unsure which edges catch light, hold your primed or base-coated miniature under a single tiny pen-flashlight in a darkened room and snap a quick phone photo. The photograph gives you an exact, foolproof light map.
 
-- Mix your glow colour as a **thin transparent glaze** (glaze medium or heavily thinned paint)
-- Apply 1 glaze to the outermost zone of the lit area
-- Apply 2–3 glazes on the mid zone
-- Apply 4–6 glazes — or a stronger mix — on surfaces immediately adjacent to the source
+## Step 2: Prepare Matte Surfaces and Layer Transparent Glazes
 
-Because glazes are transparent, the underlying paint still reads through: this is what makes OSL look like light on a surface rather than paint on top of it.
+OSL fails quickly over shiny washes or chalky thick paint because light must *tint* underlying textures rather than burying them under opaque mud:
 
-## Step 3: The Source Itself
+1. **Kill gloss shine first:** If your armour washes dried glossy, apply one light coat of Vallejo Matt Varnish so your glazes flow predictably without beading.
+2. **Mix a transparent glaze on your wet palette:** Blend 1 part vibrant glow colour (amber-orange, electric cyan, or rift-violet) with 3–4 parts acrylic glaze medium and clean water. Test on your thumbnail—your skin tone should clearly show underneath the tinted veil.
+3. **Apply stepped glaze layers from edge to core:**
+   - **Outer boundary (1–2 thin glazes):** Wick nearly dry on paper towel and brush softly across the farthest edges of the lit radius, pulling brushstrokes *toward* the light source so pigment concentrates slightly where strokes lift off nearest the emitter.
+   - **Mid zone (2–4 glazes):** Allow each layer 60 seconds to dry before adding the next pass across planes closer to the emitter.
+   - **Immediate bounce edge (4–6 glazes + white tint):** Mix a tiny touch of pale yellow or ice-white into the glow colour and focus strictly on sharp edges within 2–3 mm of the emitting object.
 
-Paint the emitting object at maximum brightness: base colour → bright tone → near-white core. The source must always be the brightest point of the model, or the whole illusion collapses.
+Because glazes remain semi-transparent, dark steel rivets, battle scratches, and fabric folds stay visible beneath the glowing wash—selling the illusion of real coloured light washing over physical material.
 
-## Step 4: Avoiding Common Over-Glowing Mistakes
+## Step 3: Push the Emitter Core to Maximum Brightness
 
-- **The "spray tan" error** — tinting every surface equally. Light has direction; distance matters
-- **Too saturated colour** — real light washes surfaces out; your glazes should lighten, not just colour
-- **Light on impossible surfaces** — the underside of an arm facing away from the torch breaks the illusion instantly
-- **Glow stronger than the source** — reflected light is always dimmer than the emitter
+This single physics rule breaks more beginner OSL attempts than anything else: **an emitter must always remain brighter than any reflection it casts.**
 
-## When to Use Which Effect
+If your lantern flame is medium orange, and the space marine shoulder beside it is also medium orange, the brain assumes the shoulder is painted orange—not illuminated. Push your light source upward in steps:
+- Base the emitter in pure white (or pale cream) so surrounding colour saturation hits maximum vibrance.
+- Paint the emitter core in the lightest, hottest hue of your chosen temperature (ice white-cyan for plasma/warp energy, bright lemon-white for torch fire, pale pink-white for violet portals).
+- Reserve pure crisp white strictly for the innermost pinprick centre of the light object itself.
 
-| Effect | Best tool | Difficulty |
-|---|---|---|
-| Small glow (eyes, coils) | Direct painting (see [glow guide](/glowing-plasma-effects/)) | Beginner |
-| Medium OSL (torch, weapon) | Glazes on facing surfaces | Intermediate |
-| Large OSL (portal, engine) | Airbrush or extensive glaze work | Advanced |
+## Step 4: Avoid the Four Most Common OSL Mistakes
 
-## Recommended Brushes and Glaze Mediums
+- **The "spray-tan" halo:** Washing the entire side of a figure evenly in fluorescent paint hides shadow contrast and looks messy. Keep deep recesses around pouches and crevices darker than lit armour ridges.
+- **Colouring impossible surfaces:** Always ask whether an underside or back rim actually faces the emitter. Glow peeking around the back of an elbow breaks immersion instantly.
+- **Over-saturating dark materials:** Remember what real coloured light does to black or dark green cloth—it slightly lightens and desaturates toward the light colour rather than turning pure neon overnight.
+- **Skipping edge catchlights:** Tiny crisp bright highlights along sharp metallic corners and visor rims facing the flame do 70% of the heavy lifting while leaving flat panels calm.
 
-| Pick | Why | Level | Buy |
+## Choosing the Right OSL Approach by Scale
+
+| Effect Size | Best Technique | Difficulty | Typical Time per Model |
 |---|---|---|---|
-| Vallejo Glaze Medium | The single most useful OSL purchase | Beginner | [Check price →](/go/vallejo-glaze-medium/) |
-| Synthetic round #2 (e.g. Princeton Velvetouch) | Holds a thin, even glaze | All | [Check price →](/go/taklon-2/) |
-| Winsor & Newton Series 7 Kolinsky #0 | Reflected streaks and the hot core | All | [Check price →](/go/ws7-0/) |
-| Vallejo Matt Varnish | Kills accidental shine before you glaze | All | [Check price →](/go/vallejo-matt-varnish/) |
+| Micro glow (eye lenses, tiny runes, buttons) | Crisp white core + single glaze halo on surrounding brow rim | Beginner | 5–10 minutes |
+| Medium OSL (torches, plasma rifles, glowing blades) | Stepped transparent glazes on directly facing panels | Intermediate | 20–35 minutes |
+| Large OSL (warp portals, vehicle engines, full diorama lanterns) | Airbrush zenithal light cone + sharp hand-brushed edge catchlights | Advanced | 45–90 minutes |
 
-*(Affiliate links — buying through them supports the workbench. Prices and stock change — each link opens the current listing.)*
+## Recommended Third-Party Brushes and Glaze Mediums
+
+You need surprisingly few specialist bottles to glaze clean, smooth directional light:
+
+| Pick | Why It Works | Level | Selection Tip |
+|---|---|---|---|
+| Vallejo Glaze Medium (70.596) | Keeps diluted pigment suspended smoothly without drying into ugly rings | Beginner | Thin slightly with water when glazing tiny 28 mm infantry panels |
+| Synthetic round #2 (e.g. Princeton Velvetouch) | Soft bristles carry transparent glazes smoothly without disturbing cured layers | All | Wick excess liquid gently on tissue before touching the model |
+| Winsor & Newton Series 7 Kolinsky #0 | Sharp tip places pinpoint hot-core dots and razor edge catchlights | All | Keep pure white mixes thin on a wet palette so tips never clog |
+| Vallejo Matt Varnish | Creates toothy matte grip over glossy washes before layering light | All | Wait 20 minutes after varnishing before pulling thin glazes |
+
+## Troubleshooting Common OSL Failures
+
+| Symptom | Likely Cause | Fast Fix |
+|---|---|---|
+| Glow reads like smeared paint rather than light | Glaze mixture was too opaque or brushed over un-thinned basecoat | Thin pigment further (1:4 with glaze medium) and re-darken distant edges |
+| Hard rings or "coffee stain" edges around glazes | Too much pooled liquid sat on the miniature surface while drying | Blot the loaded brush on paper towel until it leaves a damp sheen only |
+| Reflected armour looks just as bright as the flame | Failed to push the light emitter core all the way to bright tint + white | Re-paint emitter centre near-white and knock reflected panels down with thin base colour |
+| Light looks unnatural across dark crevices | Painted inside deep arm folds that sit in shadow away from the source | Drop a crisp dark brown/black recess shade back into non-facing crevices |
+| Chalky white glow on black armour | Added solid opaque white directly over black without intermediate hue | Glaze medium glow hue first, then layer bright pastel mix toward edges |
 
 ## FAQ
 
-**Is OSL too advanced for beginners?**
-Simple two-glaze OSL on one small light source is a beginner-accessible technique. Save the 20-glaze portal engines for model number fifty.
+**Is Object Source Lighting too difficult for beginner painters?**
+Full-figure ambient OSL takes practice, but simple two-glaze OSL around a single small torch, visor, or power sword is completely achievable within your first twenty models. Start small with a crisp bright source and one gentle reflected rim highlight.
 
-**What colour should I use for OSL?**
-Match the light source's logic: fire = warm orange, plasma = blue/cyan, warp energy = violet or storm-green. The reflected colour must always match the source hue.
+**What colours work best for believable miniature OSL?**
+Match light hue strictly to the light source's story: warm amber-orange and pale yellow for torches and braziers; cold ice-cyan for arc coils and shields; vivid storm-green or rift-violet for eerie arcane relics. Keep reflections strictly inside that same colour temperature family.
 
-**Do I need an airbrush for OSL?**
-No — an airbrush speeds up large surfaces, but glazes handle everything a tabletop model needs.
+**Do I need an airbrush to paint convincing OSL?**
+No. While an airbrush speeds up huge ambient halos across terrain portals and large battle tanks, brush glazing actually delivers tighter edge control and sharper shadow cutoffs on 28–32 mm infantry heroes.
 
-**How do I combine OSL with weathering?**
-Weather first, glow second. OSL light passes over grime naturally — but paint order matters: pigments and chipping under glazes, never on top.
+**How should I combine OSL with weathering and grime?**
+Always weather, sponge-chip, and seal dust pigments **before** painting your final glowing glazes. Real light bounces over rust, scratches, and mud; placing dark brown chips *on top* of light beams breaks the optical illusion instantly unless the emitter is actively flickering behind heavy smoke.
+
+**What ambient base coat works best under dramatic OSL?**
+Keep overall army armour slightly darker and desaturated (dark charcoal, midnight blue, muted olive, or cold gunmetal) so your localized light cone has deep contrast headroom to shine visually.
 
 ## Continue on the Workbench
 
-- 👉 **[How to Paint Glowing Plasma Effects](/glowing-plasma-effects/)** — the beginner version of this technique
-- 👉 **[Easy Weathering Techniques](/easy-weathering-techniques/)** — how grime and glow interact
-- 👉 **[Airbrush for Miniatures: Beginner Setup](/airbrush-for-beginners/)** — when you're ready to speed up
-- 👉 **[Warp Travel Explained](/warp-travel-explained/)** — the lore behind violet portal light
+- 👉 **[How to Paint Glowing Plasma Effects](/glowing-plasma-effects/)** — step-by-step practice on tight weapon coils
+- 👉 **[Easy Weathering Techniques](/easy-weathering-techniques/)** — apply grime and chips cleanly before glazing light
+- 👉 **[Airbrush for Miniatures: Beginner Setup](/airbrush-for-beginners/)** — scale up OSL across vehicles and terrain
+- 👉 **[Warp Travel Explained](/warp-travel-explained/)** — the cosmic beacon and portal light behind our lore
 
-> **OSL is the difference between a painted model and a scene.** One light source, two glazes, full commitment. **[Shop glaze mediums →](#gear)** *(affiliate links)*
+> **OSL turns a painted figurine into an illuminated moment.** Pick one hero holding a lantern or glowing blade tonight, snap a quick directional flashlight reference, and commit to two thin glazes. **[Review the glaze tools above →](#gear)**

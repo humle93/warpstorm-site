@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Warpstorm Setup (Juno Grimdark Package v2)
- * Description: Permalinks + static front page + Dark Industrial CSS + GTM (GTM-TJRRTLMH) + ensures indexing allowed. Safe to delete after use.
- * Version: 2.0.0
+ * Description: Permalinks + static front page + Dark Industrial CSS (v2.1) + GTM (GTM-TJRRTLMH) + ensures indexing allowed. Safe to delete after use.
+ * Version: 2.1.0
  * Author: Juno
  */
 
@@ -30,7 +30,7 @@ function wps_setup_run( WP_REST_Request $req ) {
 	update_option( 'show_on_front', 'page' );
 	$out['show_on_front'] = 'page';
 
-	// Sikr at s#gemaskiner ikke blokeres
+	// Sikr at søgemaskiner ikke blokeres
 	if ( (int) get_option( 'blog_public' ) !== 1 ) {
 		update_option( 'blog_public', 1 );
 		$out['blog_public'] = 'set-to-1';
@@ -50,7 +50,7 @@ function wps_setup_run( WP_REST_Request $req ) {
 }
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_register_style( 'ws-dark-industrial', plugins_url( 'dark-industrial.css', __FILE__ ), array(), '2.0' );
+	wp_register_style( 'ws-dark-industrial', plugins_url( 'dark-industrial.css', __FILE__ ), array(), '2.1' );
 	wp_enqueue_style( 'ws-dark-industrial' );
 } );
 
