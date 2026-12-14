@@ -51,3 +51,5 @@ Hvorfor den vej (opdateret efter 29/11-beslutningen): GW's IP-politik nævner an
 1. Hvert punkt har en status, der skelner mellem **klar/verificeret i repoet** og **verificeret live**.
 2. `python3 tools/verify.py` og `python3 tools/preflight_wave5.py --offline` skal køre grønt før commit/deploy.
 3. `docs/ROADMAP.md`, `README.md` og `articles/00-status.md` opdateres i samme commit som koden.
+
+**14/12/2026 — AdSense v1.4.1 (repo, ikke live):** Samtykke er nu fail-closed; CMP skal eksplicit returnere boolean `true` via `warpstorm_adsense_consent_ready`. `warpstorm_adsense_enabled` kan kun deaktivere tilladte annoncer og kan ikke omgå IP-, preview-, feed- eller samtykkebeskyttelse. Før live-aktivering: verificér CMP-integrationen og at sidecache ikke genbruger samtykkeafhængig HTML mellem besøgende, samt at WPCode snippet 229 ikke indlæser annoncer uden om beskyttelsen. Brug den opdaterede ZIP v1.4.1, ikke historiske v1.4.0. Regression: `php tools/test_adsense_consent.php` (15 scenarier), også i `tools/verify.py`. Ingen ny live-status påstås.

@@ -2,7 +2,7 @@
 """Wave 5 Surgical Deploy Pre-Flight Tool for warpstorm.online.
 
 Supports:
-  --offline         Validate Wave 5 artifacts (AdSense v1.4.0 zip, warpstorm-setup v2.1.0 zip,
+  --offline         Validate Wave 5 artifacts (AdSense v1.4.1 zip, warpstorm-setup v2.1.0 zip,
                     html/, html-v2/, meta-updates/, images/*.webp, and RUNBOOK.md pre-deploy gates).
   --live-readonly   Optional strictly read-only check via `novamira --site warpstorm.online`
                     confirming live target post IDs, pages, plugins, and media without mutations.
@@ -138,7 +138,7 @@ def check_zip_and_php(res: PreflightResult) -> None:
         if proc.returncode != 0:
             res.errors.append(f"php -l failed on {php_file.relative_to(ROOT)}: {proc.stdout} {proc.stderr}")
 
-    # 4. AdSense plugin zip v1.4.0
+    # 4. AdSense plugin zip v1.4.1
     ads_dir = ROOT / "adsense/warpstorm-adsense"
     ads_zip = ROOT / "adsense/warpstorm-adsense.zip"
     _validate_plugin_zip(
@@ -146,7 +146,7 @@ def check_zip_and_php(res: PreflightResult) -> None:
         ads_dir,
         ads_zip,
         "warpstorm-adsense",
-        expected_version="1.4.0",
+        expected_version="1.4.1",
         main_php="warpstorm-adsense.php",
         required_tokens=[
             "ca-pub-3051998776166018",
