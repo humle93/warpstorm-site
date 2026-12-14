@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Warpstorm AdSense (Juno)
  * Description: Injicerer Google AdSense verification-meta + GW-sikret head-script (ca-pub-3051998776166018) + serverer ads.txt på warpstorm.online.
- * Version: 1.4.0
+ * Version: 1.4.1
  * Author: Juno
  */
 
@@ -63,15 +63,13 @@ function warpstorm_adsense_is_excluded() {
 		}
 	}
 
-	// Consent hook: consent plugins can return false until ad_storage / consent is granted.
-	$consent_ready = (bool) apply_filters( 'warpstorm_adsense_consent_ready', true );
-	if ( ! $consent_ready ) {
-		$excluded = true;
+	// Fail closed: the CMP must explicitly confirm consent for this request.
+	// A general enable filter may disable eligible ads, but cannot bypass consent or IP exclusions.
+	if ( $excluded || true !== apply_filters( 'warpstorm_adsense_consent_ready', false ) ) {
+		return true;
 	}
 
-	$enabled = (bool) apply_filters( 'warpstorm_adsense_enabled', ! $excluded );
-
-	return ! $enabled;
+	return true !== apply_filters( 'warpstorm_adsense_enabled', true );
 }
 
 // Site-ownership verification (krævet for at tilføje sitet i AdSense)

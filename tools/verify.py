@@ -221,6 +221,13 @@ def check_php(errors: list[str]) -> None:
             if token not in txt:
                 errors.append(f"adsense plugin missing required token: {token}")
 
+    consent_test = subprocess.run(
+        ["php", str(ROOT / "tools/test_adsense_consent.php")],
+        capture_output=True, text=True,
+    )
+    if consent_test.returncode != 0:
+        errors.append(f"AdSense consent regression failed: {consent_test.stdout} {consent_test.stderr}")
+
     css_src = ROOT / "deploy/css/dark-industrial.css"
     css_plg = ROOT / "deploy/plugin/warpstorm-setup/dark-industrial.css"
     if not css_src.exists() or not css_plg.exists():

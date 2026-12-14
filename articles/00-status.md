@@ -78,3 +78,5 @@ Alle 19 HTML-filer (`html/*.html` + `html-v2/*.html`) er genereret via `deploy/t
 
 - **Model (beslutning 29/11):** AdSense-only på ikke-40K-indhold (Workbench + Lore) + fremtidige egne digitale produkter (PDF-malerguider til det originale Warpstorm-univers). Ingen affiliate-links i artiklerne.
 - **GDPR:** Google Analytics / AdSense må først loades efter gyldigt cookie-samtykke (`warpstorm_adsense_consent_ready` filter i `warpstorm-adsense.php` v1.4.0).
+
+**14/12/2026 — AdSense v1.4.1 (repo, ikke live):** Samtykke er nu fail-closed; CMP skal eksplicit returnere boolean `true` via `warpstorm_adsense_consent_ready`. `warpstorm_adsense_enabled` kan kun deaktivere tilladte annoncer og kan ikke omgå IP-, preview-, feed- eller samtykkebeskyttelse. Før live-aktivering: verificér CMP-integrationen og at sidecache ikke genbruger samtykkeafhængig HTML mellem besøgende, samt at WPCode snippet 229 ikke indlæser annoncer uden om beskyttelsen. Brug den opdaterede ZIP v1.4.1, ikke historiske v1.4.0. Regression: `php tools/test_adsense_consent.php` (15 scenarier), også i `tools/verify.py`. Ingen ny live-status påstås.
