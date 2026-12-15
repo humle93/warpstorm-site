@@ -82,6 +82,13 @@ Grundlag: 3 af 7 GSD-planer gennemført (`01-01`, `02-01`, `03-01`) = 43 %; fase
 - **Site-wide AdSense på 40K-sider indtil Plan `03-02`:** WPCode snippet `229` kører fortsat live indtil manuel deaktivering og aktivering af `warpstorm-adsense` v1.4.0 (som derefter læser `_warpstorm_disable_ads = "1"` på `ID 19–23`).
 - **GDPR (Phase 4):** GA4 (`Site Kit` + `Meow Analytics`) kører live uden cookie-samtykke-CMP indtil `04-01-PLAN.md` gennemføres.
 
+## Livemåling 15. december 2026
+
+- **Fase 3.** WPCode-snippet 229 blev efter ejerens godkendelse deaktiveret med WPCode-API'et efter privat backup. Status er `draft`, koden er intakt, og cachelisten fjernede kun 229. Friske HTTP-svar på forsiden, 40K-guiden og hobbyguiden gik fra to AdSense-scripts til ét. Den resterende tag er tilføjet af Site Kit. Ældre cachesvar viste fortsat to. AdSense v1.4.1 og Setup v2.1.0 fremgår ikke af live pluginlisten.
+- **Fase 4.** /contact/ svarer 200 uden kontaktformular eller den offentlige funktionsadresse. Initial HTML indlæser Google-tagget. Samtykkets adfærd er endnu ikke verificeret i browser.
+- **Fase 5.** ID 233 og 235 er allerede live. Alle 17 ID'er er kontrolleret. 15 står som kladder. Hub-links og den nye SEO-titel på 233 udestår.
+- **Fase 6.** ID 231 er fortsat en WordPress-kladde reserveret til ejeren.
+
 ## Deferred Items
 
 | Category | Item | Status | Deferred At | Milestone |

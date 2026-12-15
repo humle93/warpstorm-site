@@ -59,7 +59,7 @@ Plans:
 - [x] 03-01: Fuld live JSON-backup, upload af 24 WebP-medier (`ID 265–288`), canary (`ID 46`) + øvrige 16 posts (`html/`, `html-v2/`, `meta-updates/`, `_warpstorm_disable_ads = "1"`), W3TC-purge og live HTTP/JSON-LD-verifikation (udført 10/12)
 - [ ] 03-02: Manuel `wp-admin` upload/aktivering af `warpstorm-adsense.zip` (`v1.4.0`, genpakket med ejerens `ca-pub-3051998776166018`) + `warpstorm-setup.zip` (`v2.1.0`) og deaktivering af WPCode snippet `229`
 
-**Livekontrol 15/12:** Plan 03-02 skal bruge den nyere AdSense v1.4.1 og verificere CMP/cache. Sitemap lister `/privacy-policy-2/` (HTTP 404). Den gældende `/privacy-policy/` svarer HTTP 200. Afstem URL'en ved næste adminvindue og bekræft placering i Search Console. [Måling og næste kontrol](../docs/ROADMAP.md#søgesynlighed-og-bølge-5-kontrol--15-december-2026).
+**Livekontrol 15/12:** WPCode-snippet 229 er deaktiveret og stadig bevaret i WordPress. Site Kit står for den tilbageværende AdSense-laster i friske svar. Plan 03-02 skal bruge AdSense v1.4.1 og verificere CMP/cache. Sitemap lister `/privacy-policy-2/` (HTTP 404). Den gældende `/privacy-policy/` svarer HTTP 200. Afstem URL'en ved næste adminvindue og bekræft placering i Search Console. [Måling og næste kontrol](../docs/ROADMAP.md#søgesynlighed-og-bølge-5-kontrol--15-december-2026).
 
 ### Phase 4: GDPR Cookie-samtykke (CMP-hook) og Kontaktside
 **Goal**: Bringe `https://warpstorm.online` i overensstemmelse med EU/dansk GDPR for både Google AdSense (`warpstorm_adsense_consent_ready`) og GA4, etablere en reel kontaktvej på `/contact/` og rydde op i mindre wp-admin/Site Editor-detaljer.
@@ -86,6 +86,8 @@ Plans:
 
 Plans:
 - [ ] 05-01: Verificér `ID 19–23` live-paritet, IP-sikr/importér `ID 215–217`, auditér alle 17 kladder (`ID 231–257`) og publicér Bølge 6 non-GW `ID 233` (`wet-palette-diy`) + `ID 235` (`the-beacons`) efter ejer-godkendelse
+
+**Livekontrol 15/12:** De 17 tidligere kladde-ID'er er aflæst. ID 233 og 235 er publiceret, og 15 forbliver kladder. Hub-links og resten af SYNC-01 udestår. [Fase 5-verifikation](phases/05-live-sync-og-gw-ip-sikring/05-VERIFICATION.md).
 
 ### Phase 6: Menneskeskabt guide (*How to Paint Your First Miniature*) og Egne Digitale Produkter
 **Goal**: Publicere Hennings menneskeskabte begynderguide (*How to Paint Your First Miniature*, baseret på `ID 231`) og forberede egne digitale produkter (PDF-malerguider/POD via Gumroad/Payhip) til det originale Warpstorm-univers.

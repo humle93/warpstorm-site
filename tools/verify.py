@@ -121,8 +121,8 @@ BEGINNER_IMAGES_MAP = {
 
 # Existing 17 published WordPress posts with Rank Math meta payloads in meta-updates/.
 # Wave 6 repo drafts (wet-palette-diy, the-beacons) are not yet published live and do not carry live post-*.json IDs.
-META_IDS = [19, 20, 21, 22, 23] + list(range(43, 55))
-LORE_META_IDS = [47, 50, 53, 54]
+META_IDS = [19, 20, 21, 22, 23] + list(range(43, 55)) + [233, 235]
+LORE_META_IDS = [47, 50, 53, 54, 235]
 
 
 class ImgExtractor(HTMLParser):
@@ -545,7 +545,7 @@ def main() -> int:
     total_articles = len(BEGINNER_HTML) + len(WORKBENCH_SLUGS) + len(LORE_SLUGS)
     print(
         f"ALL VERIFY CHECKS PASSED ({total_articles}/{total_articles} articles, "
-        f"{img_count}/{img_count} WebP images, {len(META_IDS)}/{len(META_IDS)} live meta, "
+        f"{img_count}/{img_count} WebP images, {len(META_IDS)}/{len(META_IDS)} metadata files, "
         f"Wave 6 GW-IP-free, PHP, ZIPs, security)"
     )
     for k, v in sorted(word_counts.items()):

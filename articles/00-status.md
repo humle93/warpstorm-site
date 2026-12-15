@@ -80,3 +80,29 @@ Alle 19 HTML-filer (`html/*.html` + `html-v2/*.html`) er genereret via `deploy/t
 - **GDPR:** Google Analytics / AdSense må først loades efter gyldigt cookie-samtykke (`warpstorm_adsense_consent_ready` filter i `warpstorm-adsense.php` v1.4.0).
 
 **14/12/2026 — AdSense v1.4.1 (repo, ikke live):** Samtykke er nu fail-closed; CMP skal eksplicit returnere boolean `true` via `warpstorm_adsense_consent_ready`. `warpstorm_adsense_enabled` kan kun deaktivere tilladte annoncer og kan ikke omgå IP-, preview-, feed- eller samtykkebeskyttelse. Før live-aktivering: verificér CMP-integrationen og at sidecache ikke genbruger samtykkeafhængig HTML mellem besøgende, samt at WPCode snippet 229 ikke indlæser annoncer uden om beskyttelsen. Brug den opdaterede ZIP v1.4.1, ikke historiske v1.4.0. Regression: `php tools/test_adsense_consent.php` (15 scenarier), også i `tools/verify.py`. Ingen ny live-status påstås.
+
+## Status for Bølge 6 og de 17 tidligere kladder · 15. december 2026
+
+WordPress viser 15 kladder og to publicerede artikler i dette udvalg. Ordtallene er målt i den lagrede WordPress-brødtekst uden HTML, script og CSS. Status blev læst via Novamira.
+
+| ID | Slug | Status | Ord | Spor | Handling |
+| --- | --- | --- | ---: | --- | --- |
+| 231 | `how-to-paint-your-first-miniature` | `draft` | 366 | 40K · ejerforfatter | Reserveret til Henning i fase 6. |
+| 232 | `first-500-point-game-warhammer-40k` | `draft` | 255 | 40K · ejerforfatter | Behold som kladde. |
+| 233 | `wet-palette-diy` | `publish` | 2706 | Non-GW Workbench | Publiceret. Opret ikke igen. |
+| 234 | `contrast-paints-for-beginners` | `draft` | 219 | 40K · ejerforfatter | Behold som kladde. |
+| 235 | `the-beacons` | `publish` | 1632 | Original Lore | Publiceret. Opret ikke igen. |
+| 241 | `batch-painting-miniatures` | `draft` | 262 | Workbench · GW-produktomtale | Kladde. Erstat navngivne produkter ved non-GW-redigering. |
+| 242 | `miniature-basing-guide` | `draft` | 266 | Workbench | Kladde. Gennemgå værktøjseksempler. |
+| 243 | `miniature-photography-for-beginners` | `draft` | 237 | Workbench | Kladde. Gennemgå eksempler og billeder. |
+| 244 | `warhammer-40k-glossary-for-beginners` | `draft` | 328 | 40K · ejerforfatter | Behold som kladde. |
+| 245 | `combat-patrol-boxes-explained` | `draft` | 241 | 40K · ejerforfatter | Behold som kladde. |
+| 251 | `best-starter-paints-for-miniatures` | `draft` | 302 | Workbench · GW-produktomtale | Kladde. Erstat navngivne produkter ved non-GW-redigering. |
+| 252 | `storm-metal-warpstorm` | `draft` | 232 | Original Lore | Kladde. Gennemgå før udgivelse. |
+| 253 | `ghost-ship-stories-ii` | `draft` | 255 | Original Lore | Kladde. Gennemgå før udgivelse. |
+| 254 | `the-industrial-zealots-faction-guide` | `draft` | 213 | Original Lore | Kladde. Gennemgå før udgivelse. |
+| 255 | `the-void-nomads-faction-guide` | `draft` | 220 | Original Lore | Kladde. Gennemgå før udgivelse. |
+| 256 | `the-corrupt-cults-faction-guide` | `draft` | 207 | Original Lore | Kladde. Gennemgå før udgivelse. |
+| 257 | `warpstorm-timeline` | `draft` | 225 | Original Lore | Kladde. Gennemgå før udgivelse. |
+
+De to Bølge 6-artikler har selvrefererende canonical, et enkelt H1, WebP-forsidebillede og forventede Article/FAQPage-schemaer. Wet Palette DIY har også HowTo. De respektive hub-links blev ikke fundet på Workbench eller Lore. Rank Math-titlen for 233 er afkortet midt i sidste ord på live-sitet. [Repoets korrigerede SEO-titel](../meta-updates/post-233.json) er klar til en særskilt live-opdatering. Metadatafilen til 235 matcher live.

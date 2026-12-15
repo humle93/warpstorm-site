@@ -30,7 +30,7 @@ Hvorfor den vej (opdateret efter 29/11-beslutningen): GW's IP-politik nævner an
 | 1 | **Manuel upload & aktivering af plugin-zips i `wp-admin` (`adsense/warpstorm-adsense.zip` v1.4.0 + `deploy/plugin/warpstorm-setup.zip` v2.1.0)** | Henning (`wp-admin → Plugins`) | **Udestår manuelt (Plan `03-02`):** Publisher-ID er bekræftet som `ca-pub-3051998776166018` og pakket i `adsense/warpstorm-adsense.zip`. Novamira `2.0.2` på PHP `8.5.13` fejler på `confirmation-status` (`Unknown named parameter $group` på `03bedefc2abeea465ebddc2b5a9ade7a`), så begge `.zip`-pakker skal uploades manuelt i `wp-admin`, hvorefter **WPCode snippet `229` deaktiveres** | Aktiverer GW-IP-ekskludering (`_warpstorm_disable_ads = "1"` er allerede sat live på `ID 19–23`) samt mobilmenu + læsbarhed |
 | 2 | **Cookie-samtykke (GDPR)** koblet på `warpstorm_adsense_consent_ready` og GA4 | Henning vælger CMP, Claude forbinder hook | Hook indbygget i `warpstorm-adsense.php` v1.4.0 | GDPR-krav for EU-besøgende før AdSense/GA4 kører |
 | 3 | **Småting i wp-admin & nyere live-indhold (`ID 215–217`):** offentlig kontaktvej på `/contact/`, menu i Site Editor, IP-rensning af `ID 215–217`, deaktiver Novamira når ubrugt | Henning + Claude | `/privacy-policy/` (`ID 15`) og `/contact/` (`ID 13`) bevaret urørt; `ID 215–217` udestår til Fase 5 | Lukker manglende kontaktvej, GW-disclaimer på `215–217` og sikkerhedshygiejne |
-| 4 | **Nye artikler (Bølge 6):** *Wet Palette DIY* (`ID 233`) & *The Beacons* (`ID 235`) klar i repoet; *How to Paint Your First Miniature* (`ID 231`) forbeholdt Henning | Claude (repo-udkast færdige) + Henning (menneskelig 40K-guide) | `wet-palette-diy` & `the-beacons` verificeret i repo; `How to Paint...` afventer Henning | Udvider ikke-40K AdSense-indhold og bevarer menneskeligt forfatterskab på 40K |
+| 4 | **Bølge 6 og næste guide** | Henning + agent | *Wet Palette DIY* og *The Beacons* er begge publiceret. Tilføj links fra de respektive hubs. *How to Paint Your First Miniature* ligger som kladde til Henning. | Afslutter de resterende indholdskrav |
 
 ## Søgesynlighed og Bølge 5-kontrol · 15. december 2026
 
@@ -39,6 +39,12 @@ Hvorfor den vej (opdateret efter 29/11-beslutningen): GW's IP-politik nævner an
 - [robots.txt](https://warpstorm.online/robots.txt) annoncerer [sitemap_index.xml](https://warpstorm.online/sitemap_index.xml) med tre gyldige XML-undersitemaps og 32 URL'er. 31 returnerede HTTP 200 med selvrefererende canonical og uden `noindex`. `/privacy-policy-2/` returnerede HTTP 404. Den [gældende politik](https://warpstorm.online/privacy-policy/) returnerede HTTP 200.
 - **Fase 3 · Plan 03-02.** Brug AdSense v1.4.1 med samtykkekontrol og Setup v2.1.0 ved det næste adminvindue. CMP, sidecache, liveaktivering og deaktivering af WPCode `229` udestår. Afstem den forældede privatlivs-URL med WordPress, behold den gældende politik, og kontrollér efter cachetømning at sitemappet kun indeholder den gældende URL. Bevar en vej videre fra den gamle URL med omdirigering til den gældende politik.
 - **Indekseringskontrol.** Inspicér forsiden og [Start Here](https://warpstorm.online/start-here/) i Search Console og kontrollér at sitemap er behandlet.
+
+## Drift efter deaktivering af WPCode 229 · 15. december 2026
+
+Ejerens godkendte deaktivering satte WPCode-snippet 229 til kladde og bevarede koden. Kun 229 forsvandt fra WPCode-cachen. Friske svar viser én AdSense-laster, identificeret som Site Kit via HTML-kommentaren omkring scriptet. Den findes også på 40K-guiden. Ældre cachesvar viste begge lastere. GA-tagget var til stede. Ads-aktivering efter samtykke og IP-ekskluderingen er fortsat åbne.
+
+Wave 6-artiklerne er begge live. Femten andre indlæg i kladdeudvalget blev bekræftet som kladder. Se [artikelstatus](../articles/00-status.md#status-for-bølge-6-og-de-17-tidligere-kladder--15-december-2026).
 
 ## Senere
 

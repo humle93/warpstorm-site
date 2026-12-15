@@ -70,3 +70,8 @@ behavior_unverified: 1
 ---
 *Verificeret: 2026-12-10T16:49:00Z*
 *Verifikator: Antigravity subagent*
+
+
+## Ny delverifikation 15. december 2026
+
+Efter ejerens godkendelse er WPCode-snippet 229 deaktiveret med WPCode-API'et efter backup. WordPress viste `draft`, koden var uændret, og kun 229 forsvandt fra WPCode-cachen. Friske svar på 40K-guiden og hobbyguiden viste én AdSense-laster, identificeret som Site Kit via kildekodens HTML-kommentar. Udrulning af AdSense v1.4.1 og Setup v2.1.0, erstatning af Site Kit-lasteren og samtykkeverifikation udestår. Fase 3 forbliver `human_needed`.
