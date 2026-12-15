@@ -46,7 +46,7 @@ Sider tilføjet 16/11: Terms & Conditions (id 161). Forsiden hedder nu "Home".
 
 ## Indtægt
 - Plan (16/11): affiliate på hobby-udstyr først (Wayland 5 %, Amazon ~3-4 %), dernæst egne digitale malerguider til Warpstorm-fraktionerne. Annoncer sidst eller slet ikke: Games Workshops IP-politik nævner annonceindtægt eksplicit som kommerciel brug.
-- `adsense/warpstorm-adsense` (plugin) og Ads.txt Manager findes, men der er ingen aktiv AdSense-konto i repoet.
+- AdSense: `ads.txt` og scriptet kommer fra Site Kit (udgiver-ID `pub-3051998776166018`, målt 15/12 2026 på live). Det gamle plugin `adsense/warpstorm-adsense` (andet ID) er slettet fra repoet.
 - Affiliate-konti: **ingen endnu.** Uden dem virker `/go/`-linksene ikke (se `docs/affiliate-links.md`).
 
 ## Næste skridt (i rækkefølge — fuld version i [`docs/ROADMAP.md`](../docs/ROADMAP.md))
