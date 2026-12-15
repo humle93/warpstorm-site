@@ -74,4 +74,4 @@ behavior_unverified: 1
 
 ## Ny delverifikation 15. december 2026
 
-Efter ejerens godkendelse er WPCode-snippet 229 deaktiveret med WPCode-API'et efter backup. WordPress viste `draft`, koden var uændret, og kun 229 forsvandt fra WPCode-cachen. Friske svar på 40K-guiden og hobbyguiden viste én AdSense-laster, identificeret som Site Kit via kildekodens HTML-kommentar. Udrulning af AdSense v1.4.1 og Setup v2.1.0, erstatning af Site Kit-lasteren og samtykkeverifikation udestår. Fase 3 forbliver `human_needed`.
+Efter ejerens godkendelse er WPCode-snippet 229 deaktiveret med WPCode-API'et efter backup. WordPress viste `draft`, koden var uændret, og kun 229 forsvandt fra WPCode-cachen. Friske svar på 40K-guiden og hobbyguiden viste én AdSense-laster, identificeret som Site Kit via kildekodens HTML-kommentar. Ejeren har valgt at beholde Site Kit. Efter tømning af W3 Total Cache-sidecachen viste alle 31 fungerende sitemap-URL’er kun Site Kit-lasteren. Setup v2.1.0 og bevis for samtykke og 40K-ekskludering udestår. AdSense v1.4.1 er staged og kræver en opsætning som bevarer Site Kit uden en ekstra AdSense-laster. Fase 3 forbliver `human_needed`.

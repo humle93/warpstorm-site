@@ -44,6 +44,8 @@ Hvorfor den vej (opdateret efter 29/11-beslutningen): GW's IP-politik nævner an
 
 Ejerens godkendte deaktivering satte WPCode-snippet 229 til kladde og bevarede koden. Kun 229 forsvandt fra WPCode-cachen. Friske svar viser én AdSense-laster, identificeret som Site Kit via HTML-kommentaren omkring scriptet. Den findes også på 40K-guiden. Ældre cachesvar viste begge lastere. GA-tagget var til stede. Ads-aktivering efter samtykke og IP-ekskluderingen er fortsat åbne.
 
+Ejeren valgte at beholde Site Kit og holde WPCode 229 deaktiveret. W3 Total Cache's sidecache blev tømt. Efter tømningen viste alle 31 fungerende sitemap-URL'er nøjagtig én AdSense-laster fra Site Kit. Den gamle `/privacy-policy-2/` returnerer stadig 404. Site Kit leverer også lasteren på 40K-guiden, så ekskluderingen og samtykket skal stadig verificeres.
+
 Wave 6-artiklerne er begge live. Femten andre indlæg i kladdeudvalget blev bekræftet som kladder. Se [artikelstatus](../articles/00-status.md#status-for-bølge-6-og-de-17-tidligere-kladder--15-december-2026).
 
 ## Senere
