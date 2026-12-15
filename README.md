@@ -47,3 +47,5 @@ python3 deploy/tools/mkzip.py
 ## Noter
 
 - Live-adgang sker via Novamira / Royal MCP og følger `deploy/RUNBOOK.md` (kirurgisk opdatering og backup) — skub aldrig hele repoet blindt til produktion.
+
+**14/12/2026 — AdSense v1.4.1 (repo, ikke live):** Samtykke er nu fail-closed; CMP skal eksplicit returnere boolean `true` via `warpstorm_adsense_consent_ready`. `warpstorm_adsense_enabled` kan kun deaktivere tilladte annoncer og kan ikke omgå IP-, preview-, feed- eller samtykkebeskyttelse. Før live-aktivering: verificér CMP-integrationen og at sidecache ikke genbruger samtykkeafhængig HTML mellem besøgende, samt at WPCode snippet 229 ikke indlæser annoncer uden om beskyttelsen. Brug den opdaterede ZIP v1.4.1, ikke historiske v1.4.0. Regression: `php tools/test_adsense_consent.php` (15 scenarier), også i `tools/verify.py`. Ingen ny live-status påstås.
