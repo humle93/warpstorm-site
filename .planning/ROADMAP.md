@@ -59,6 +59,8 @@ Plans:
 - [x] 03-01: Fuld live JSON-backup, upload af 24 WebP-medier (`ID 265–288`), canary (`ID 46`) + øvrige 16 posts (`html/`, `html-v2/`, `meta-updates/`, `_warpstorm_disable_ads = "1"`), W3TC-purge og live HTTP/JSON-LD-verifikation (udført 10/12)
 - [ ] 03-02: Manuel `wp-admin` upload/aktivering af `warpstorm-adsense.zip` (`v1.4.0`, genpakket med ejerens `ca-pub-3051998776166018`) + `warpstorm-setup.zip` (`v2.1.0`) og deaktivering af WPCode snippet `229`
 
+**Livekontrol 15/12:** Plan 03-02 skal bruge den nyere AdSense v1.4.1 og verificere CMP/cache. Sitemap lister `/privacy-policy-2/` (HTTP 404). Den gældende `/privacy-policy/` svarer HTTP 200. Afstem URL'en ved næste adminvindue og bekræft placering i Search Console. [Måling og næste kontrol](../docs/ROADMAP.md#søgesynlighed-og-bølge-5-kontrol--15-december-2026).
+
 ### Phase 4: GDPR Cookie-samtykke (CMP-hook) og Kontaktside
 **Goal**: Bringe `https://warpstorm.online` i overensstemmelse med EU/dansk GDPR for både Google AdSense (`warpstorm_adsense_consent_ready`) og GA4, etablere en reel kontaktvej på `/contact/` og rydde op i mindre wp-admin/Site Editor-detaljer.
 **Depends on**: Phase 3

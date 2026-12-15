@@ -32,6 +32,14 @@ Hvorfor den vej (opdateret efter 29/11-beslutningen): GW's IP-politik nævner an
 | 3 | **Småting i wp-admin & nyere live-indhold (`ID 215–217`):** offentlig kontaktvej på `/contact/`, menu i Site Editor, IP-rensning af `ID 215–217`, deaktiver Novamira når ubrugt | Henning + Claude | `/privacy-policy/` (`ID 15`) og `/contact/` (`ID 13`) bevaret urørt; `ID 215–217` udestår til Fase 5 | Lukker manglende kontaktvej, GW-disclaimer på `215–217` og sikkerhedshygiejne |
 | 4 | **Nye artikler (Bølge 6):** *Wet Palette DIY* (`ID 233`) & *The Beacons* (`ID 235`) klar i repoet; *How to Paint Your First Miniature* (`ID 231`) forbeholdt Henning | Claude (repo-udkast færdige) + Henning (menneskelig 40K-guide) | `wet-palette-diy` & `the-beacons` verificeret i repo; `How to Paint...` afventer Henning | Udvider ikke-40K AdSense-indhold og bevarer menneskeligt forfatterskab på 40K |
 
+## Søgesynlighed og Bølge 5-kontrol · 15. december 2026
+
+`site:warpstorm.online` og domænesøgningen viste omtale på tredjepartssider. Ingen af resultaterne viste en side fra Warpstorm. Ejerens Search Console-ejendom kan afklare status pr. URL med [URL Inspection](https://support.google.com/webmasters/answer/12482179).
+
+- [robots.txt](https://warpstorm.online/robots.txt) annoncerer [sitemap_index.xml](https://warpstorm.online/sitemap_index.xml) med tre gyldige XML-undersitemaps og 32 URL'er. 31 returnerede HTTP 200 med selvrefererende canonical og uden `noindex`. `/privacy-policy-2/` returnerede HTTP 404. Den [gældende politik](https://warpstorm.online/privacy-policy/) returnerede HTTP 200.
+- **Fase 3 · Plan 03-02.** Brug AdSense v1.4.1 med samtykkekontrol og Setup v2.1.0 ved det næste adminvindue. CMP, sidecache, liveaktivering og deaktivering af WPCode `229` udestår. Afstem den forældede privatlivs-URL med WordPress, behold den gældende politik, og kontrollér efter cachetømning at sitemappet kun indeholder den gældende URL. Bevar en vej videre fra den gamle URL med omdirigering til den gældende politik.
+- **Indekseringskontrol.** Inspicér forsiden og [Start Here](https://warpstorm.online/start-here/) i Search Console og kontrollér at sitemap er behandlet.
+
 ## Senere
 
 - **Digitale produkter til eget univers:** PDF-malerguider og farveskemaer til Industrial Zealots, Void Nomads og Corrupt Cults via Gumroad/Payhip.
