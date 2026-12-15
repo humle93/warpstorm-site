@@ -1,6 +1,6 @@
 # Pinterest-opslag (AI-udkast, 9. december 2026)
 
-Status: **kladder** (17 artikler: 231-235, 241-245, 251-257). Intet er postet. Billeder mangler (ingen betalt billednøgle). Pin-format: 1000x1500 px (2:3).
+Status: **artiklerne er udgivet 15/12 2026** (231-235, 241-245, 251-257). Pins er ikke postet (Pinterest ikke koblet til). Pin-billeder (1000x1500) er ikke lavet; artiklernes fremhævede billeder findes. Pin-format: 1000x1500 px (2:3).
 Board-forslag: "Miniature Painting for Beginners", "Warhammer 40K Starter Guide", "Hobby Tools", "Original Sci-Fi Lore".
 Alle links peger på kladder (post-ID i parentes) og virker først, når Henning har udgivet artiklen.
 
