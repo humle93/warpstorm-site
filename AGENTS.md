@@ -44,7 +44,7 @@ Sproget er dansk i dokumentation og commits, engelsk i selve sitets indhold.
 
 ## Codex: autonom live-køreplan (tilføjet 17/12/2026)
 
-**Læs og følg `docs/CODEX-ROADMAP-LIVE.md` først** (batches, live-kørselsmodel med snapshot/måling/rollback, publiceringsgate og hårde grænser). Baggrund og målinger: `docs/CODEX-ROADMAP-4-SITES.md`.
+**Start med `docs/CODEX-KOEREPLAN.md` (kort, kørbar rækkefølge), og læs og følg `docs/CODEX-ROADMAP-LIVE.md`** (batches, live-kørselsmodel med snapshot/måling/rollback, publiceringsgate og hårde grænser). Baggrund og målinger: `docs/CODEX-ROADMAP-4-SITES.md`.
 
 - Dette repo → site `warpstorm.online` → Novamira-server `novamira_warpstorm` i `~/.codex/config.toml`. Brug KUN den; ingen krydssite-skrivning.
 - Mål før/efter hver batch: `python3 tools/live_baseline.py warpstorm.online --out docs/baselines/<batch>`, `python3 tools/quality_gate.py warpstorm.online`, `node tools/consent_check.js warpstorm.online /`.
