@@ -1,0 +1,7 @@
+/* Warpstorm: artikel-H1 var mørk på mørk baggrund (kontrastfejl, set 18/12-2026).
+   Indsættes i Appearance > Customize > Additional CSS via Command Center (draft først). */
+body.single h1,
+body.single .entry-title,
+body.single .wp-block-post-title {
+	color: #f3eefc !important;
+}
