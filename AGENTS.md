@@ -40,3 +40,13 @@ Live-adgang for Claude sker via Warp-connectoren (Royal MCP) og Steam/Novamira �
 containerens eget netværk når ikke warpstorm.online direkte.
 
 Sproget er dansk i dokumentation og commits, engelsk i selve sitets indhold.
+
+
+## Codex: autonom live-køreplan (tilføjet 17/12/2026)
+
+**Start med `docs/CODEX-KOEREPLAN.md` (kort, kørbar rækkefølge), og læs og følg `docs/CODEX-ROADMAP-LIVE.md`** (batches, live-kørselsmodel med snapshot/måling/rollback, publiceringsgate og hårde grænser). Baggrund og målinger: `docs/CODEX-ROADMAP-4-SITES.md`.
+
+- Dette repo → site `warpstorm.online` → Novamira-server `novamira_warpstorm` i `~/.codex/config.toml`. Brug KUN den; ingen krydssite-skrivning.
+- Mål før/efter hver batch: `python3 tools/live_baseline.py warpstorm.online --out docs/baselines/<batch>`, `python3 tools/quality_gate.py warpstorm.online`, `node tools/consent_check.js warpstorm.online /`.
+- Rollback-filer i `docs/rollback/<batch>/`; checkpoints i `docs/CHECKPOINT.md`.
+- Eksisterende regler i denne fil gælder fortsat og går forud ved konflikt.
