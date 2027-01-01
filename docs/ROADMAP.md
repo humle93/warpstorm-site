@@ -71,12 +71,23 @@ Wave 6-artiklerne er begge live. Femten andre indlæg i kladdeudvalget blev bekr
 3. `docs/ROADMAP.md`, `README.md` og `articles/00-status.md` opdateres i samme commit som koden.
 
 **14/12/2026 — AdSense v1.4.1 (repo, ikke live):** Samtykke er nu fail-closed; CMP skal eksplicit returnere boolean `true` via `warpstorm_adsense_consent_ready`. `warpstorm_adsense_enabled` kan kun deaktivere tilladte annoncer og kan ikke omgå IP-, preview-, feed- eller samtykkebeskyttelse. Før live-aktivering: verificér CMP-integrationen og at sidecache ikke genbruger samtykkeafhængig HTML mellem besøgende, samt at WPCode snippet 229 ikke indlæser annoncer uden om beskyttelsen. Brug den opdaterede ZIP v1.4.1, ikke historiske v1.4.0. Regression: `php tools/test_adsense_consent.php` (15 scenarier), også i `tools/verify.py`. Ingen ny live-status påstås.
-<<<<<<< Updated upstream
-## 2026-12-18
-- `deploy/css/h1-contrast-fix.css`: kontrastfix til artikel-H1 (mørk på mørk). Klar som kladde, IKKE udrullet. Udrulning via RUNBOOK (canary + rollback).
-=======
 ## Business, keywords and AEO · 17 December 2026
 
 The current strategy brief is [`BUSINESS-SEO-AEO-PLAN-2026-12-17.md`](BUSINESS-SEO-AEO-PLAN-2026-12-17.md). It keeps the business model AdSense-only on consent-approved non-GW content, protects the ad-free 40K funnel, and records the missing GSC/earnings baseline instead of guessing. Live deployment gates and IP rules above remain authoritative.
 
->>>>>>> Stashed changes
+## 2026-12-18
+
+- `deploy/css/h1-contrast-fix.css`: kontrastfix til artikel-H1 (mørk på mørk). Klar som kladde, IKKE udrullet. Udrulning via RUNBOOK (canary + rollback).
+
+## Live-scan 1. januar 2027
+
+**Faktisk tilstand målt live over HTTPS + WP REST (1. januar 2027):**
+
+- **Publiceret indhold:** `119` publicerede indlæg, `14` sider og `20` kategorier (`0` indlæg under 300 ord i de første 100 indlæg).
+- **Verificeret live OK:** `HTTP 200` på `/`, `/robots.txt`, `/sitemap_index.xml`, `/ads.txt` (`pub-3051998776166018`), `/llms.txt` og `/.well-known/security.txt` (`contact@warpstorm.online`). `/best-warhammer-40k-army-for-beginners/` er bekræftet **annoncefri** (`adsbygoogle_loaded=False`). `/privacy-policy-2/` viderestiller til `/privacy-policy/` (`HTTP 301` → `200`). `/contact/` har formular/mail. Complianz blocking aktiv (`cmplz_blocking=True`). `REST users` returnerer `401`.
+- **Åbne fejl fundet live:**
+  1. `3` nye posts fra `2027-01-01` mangler `featured_media` (`img=0`): `#953` (`wet-palette-guide-miniatures`), `#964` (`streaking-grime-alternative`) og `#1049` (`grim-or-grime`).
+  2. `/category/uncategorized/` (`noindex`) optræder stadig i `category-sitemap.xml`.
+  3. Aflæs Googles præcise AdSense-afslagsgrund (17./27. dec.) og gennemgå billedrettigheder før ny AdSense-vurdering.
+  4. `deploy/css/h1-contrast-fix.css` og Prio 1-kladde (`magnetic vs foam cases`, 26/12) afventer gennemgang/udrulning i Phase 5.
+

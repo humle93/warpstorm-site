@@ -15,29 +15,29 @@
     },
     {
       "number": "3",
-      "name": "Bølge 5 Kirurgisk Deploy [owner]",
-      "status": "human_needed"
+      "name": "Bølge 5 Kirurgisk Deploy og AdSense/40K-ekskludering",
+      "status": "complete"
     },
     {
       "number": "4",
-      "name": "GDPR Cookie-samtykke og Kontaktside",
-      "status": "planned"
+      "name": "GDPR, Sitemap-oprydning, Billeder og AdSense-afslag",
+      "status": "human_needed"
     },
     {
       "number": "5",
-      "name": "Live-synkronisering og IP-sikring af nyere indhold",
+      "name": "Live-synkronisering, H1-kontrastfix og Kladder",
       "status": "planned"
     },
     {
       "number": "6",
-      "name": "Menneskeskabt guide og Egne Digitale Produkter",
-      "status": "planned"
+      "name": "Menneskeskabt guide og Egne Digitale Produkter (Deferred v2.0)",
+      "status": "deferred"
     }
   ],
   "next": {
-    "command": "Manual wp-admin -> Plugins -> Upload Plugin: adsense/warpstorm-adsense.zip (v1.4.0, ca-pub-3051998776166018) + deploy/plugin/warpstorm-setup.zip (v2.1.0), then deactivate WPCode snippet 229",
-    "label": "Owner uploads warpstorm-adsense v1.4.0 (ca-pub-3051998776166018) and warpstorm-setup v2.1.0 in wp-admin and deactivates WPCode snippet 229 (Plan 03-02; Phases 4-6 planned)",
-    "reason": "Plan 03-01 (24 WebP images + 17 Wave 5 posts + Rank Math + _warpstorm_disable_ads=1) is live and verified, and publisher ID ca-pub-3051998776166018 is confirmed and packaged in warpstorm-adsense.zip (03-VERIFICATION.md = human_needed); Novamira 2.0.2 PHP 8.5 $group bug requires manual wp-admin zip upload before Phase 4"
+    "command": "Add featured_media to posts #953, #964, #1049; exclude /category/uncategorized/ from Rank Math category-sitemap.xml; read Dec 17/27 AdSense rejection reason and verify image rights",
+    "label": "Phase 4: fix 3 missing featured images, remove uncategorized from sitemap, check AdSense Policy Center & image rights",
+    "reason": "2027-01-01 live scan verified 119 posts, 40K beginner guide ad-free (adsbygoogle=False), /privacy-policy-2/ 301 redirect, /contact/ live, and Complianz blocking active; remaining blockers are #953/#964/#1049 images, uncategorized sitemap URL, and AdSense rejection review"
   },
-  "updated_at": "2026-12-10T16:49:00.000Z"
+  "updated_at": "2027-01-01T23:25:00.000Z"
 }
