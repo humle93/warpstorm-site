@@ -12,10 +12,10 @@ Denne roadmap tager `https://warpstorm.online` fra verificeret live-baseline og 
 
 - [x] **Phase 1: Live Baseline og Begynder-post Drift-audit** - Read-only baseline af hele WordPress-sitet og fuld drift-analyse mellem live og repo.
 - [x] **Phase 2: Bølge 6 Non-GW Guider og Bølge 5 Pre-Flight** - To 100 % GW-IP-frie guides (`wet-palette-diy` + `the-beacons`), WebP-diagrammer, `verify.py`-registrering og `tools/preflight_wave5.py`. (completed 2026-12-10)
-- [ ] **Phase 3: Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner]** - Ejer-gated live-deploy af v1.4.0/v2.1.0 plugins, 24+ WebP-billeder, opdateret indhold og Rank Math-metadata efter `deploy/RUNBOOK.md`.
-- [ ] **Phase 4: GDPR Cookie-samtykke (CMP-hook) og Kontaktside** - Cookie-samtykke-CMP koblet til `warpstorm_adsense_consent_ready` + GA4, offentlig kontaktvej på `/contact/` og Site Editor/wp-admin oprydning.
-- [ ] **Phase 5: Live-synkronisering og IP-sikring af nyere indhold (`ID 215–217`, `231–257`)** - Synkronisering af `ID 19–23`, oprydning/IP-sikring af nyere live-posts (`215–217`) og revision af de 17 kladder (`231–257`).
-- [ ] **Phase 6: Menneskeskabt guide (*How to Paint Your First Miniature*) og Egne Digitale Produkter** - Hennings menneskeskabte begynderguide samt originale PDF-malerguider og POD til Warpstorm-universet.
+- [ ] **Phase 3: Bølge 5 Kirurgisk Deploy (`adsense`, `warpstorm-setup`, WebP, HTML & Meta) [owner]** - WPCode `229` deaktiveret (15/12), 40K-guide verificeret annoncefri (`adsbygoogle_loaded=False` 2027-01-01), `/privacy-policy-2/` → `301`; mangler evt. `warpstorm-adsense.zip` v1.4.1 / `warpstorm-setup.zip` v2.1.0 live-verifikation.
+- [ ] **Phase 4: GDPR, Sitemap-oprydning, Billeder og AdSense-afslag** - Sæt `featured_media` på `#953`, `#964` og `#1049`, udeluk `/category/uncategorized/` fra `category-sitemap.xml`, aflæs AdSense-afslag (17./27. dec.) + billedrettigheder, og verificér Complianz/GA4. (`/contact/` er live med formular/mail pr. 2027-01-01.)
+- [ ] **Phase 5: Live-synkronisering, H1-kontrastfix og Kladder** - Udrul `deploy/css/h1-contrast-fix.css` efter RUNBOOK, hub-links til Bølge 6 (`ID 233`/`235`), IP-sikring af `ID 215–217` og revision af kladder inkl. Prio 1 (`magnetic vs foam cases`, 26/12).
+- [ ] **Phase 6: Menneskeskabt guide (*How to Paint Your First Miniature*) og Egne Digitale Produkter** - **⏸️ DEFERRED (Milestone v2.0, 2027-01-01):** parkeres indtil Phase 4–5 og AdSense er lukket.
 
 ## Phase Details
 
